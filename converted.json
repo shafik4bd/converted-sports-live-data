@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-17T01:36:12Z",
-  "totalStreams": 279,
-  "liveCount": 43,
+  "lastUpdated": "2026-12-17T07:45:23Z",
+  "totalStreams": 210,
+  "liveCount": 20,
   "channels": [
     {
       "id": "aus-vs-nz-s1",
@@ -60,39 +60,18 @@
       "link": "http://193.47.62.55/hls/55GGG.m3u8"
     },
     {
-      "id": "aew-vs-aew-s1",
-      "name": "AEW vs AEW Stream 1",
+      "id": "hur-vs-hea",
+      "name": "HUR vs HEA",
       "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd"
+      "link": "https://no_link.m3u8"
     },
     {
-      "id": "aew-vs-aew-s2",
-      "name": "AEW vs AEW Stream 2",
+      "id": "sa-vs-eng",
+      "name": "SA vs ENG",
       "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd"
-    },
-    {
-      "id": "aew-vs-aew-s3",
-      "name": "AEW vs AEW Stream 3",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://chatgpt.hereisman.net/playlist/54227/load-playlist.m3u8"
-    },
-    {
-      "id": "celtics-vs-wizard-s1",
-      "name": "Celtics vs Wizard Stream 1",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://chatgpt.hereisman.net/playlist/62765/load-playlist.m3u8"
-    },
-    {
-      "id": "celtics-vs-wizard-s2",
-      "name": "Celtics vs Wizard Stream 2",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://chatgpt.hereisman.net/playlist/62751/load-playlist.m3u8"
+      "link": "https://no_link.m3u8"
     },
     {
       "id": "golf-eventos-vs-golf-eventos-s1",
@@ -114,146 +93,6 @@
       "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
       "link": "http://193.47.62.59/hls/UUUU.m3u8"
-    },
-    {
-      "id": "hornets-vs-clipper",
-      "name": "Hornets vs Clipper",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://chatgpt.hereisman.net/playlist/62756/load-playlist.m3u8"
-    },
-    {
-      "id": "magic-vs-cavalier",
-      "name": "Magic vs Cavalier",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://chatgpt.hereisman.net/playlist/62755/load-playlist.m3u8"
-    },
-    {
-      "id": "nets-vs-maverick",
-      "name": "Nets vs Maverick",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://chatgpt.hereisman.net/playlist/62768/load-playlist.m3u8"
-    },
-    {
-      "id": "pacers-vs-warrior",
-      "name": "Pacers vs Warrior",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://chatgpt.hereisman.net/playlist/62750/load-playlist.m3u8"
-    },
-    {
-      "id": "pistons-vs-sun",
-      "name": "Pistons vs Sun",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://chatgpt.hereisman.net/playlist/62753/load-playlist.m3u8"
-    },
-    {
-      "id": "raptors-vs-spur-s1",
-      "name": "Raptors vs Spur Stream 1",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd"
-    },
-    {
-      "id": "raptors-vs-spur-s2",
-      "name": "Raptors vs Spur Stream 2",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd"
-    },
-    {
-      "id": "raptors-vs-spur-s3",
-      "name": "Raptors vs Spur Stream 3",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd"
-    },
-    {
-      "id": "raptors-vs-spur-s4",
-      "name": "Raptors vs Spur Stream 4",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://chatgpt.hereisman.net/playlist/62769/load-playlist.m3u8"
-    },
-    {
-      "id": "y-rodriguez-vs-s-garcia-s1",
-      "name": "Y. Rodriguez vs S. Garcia Stream 1",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/61pvjlznzc/out/v1/46f0da09d2bc42fead033b5743218008/cenc.mpd"
-    },
-    {
-      "id": "y-rodriguez-vs-s-garcia-s2",
-      "name": "Y. Rodriguez vs S. Garcia Stream 2",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zv4fnkrrix/out/v1/5cb72377d0834bb68d7bd178dc413118/cenc.mpd"
-    },
-    {
-      "id": "y-rodriguez-vs-s-garcia-s3",
-      "name": "Y. Rodriguez vs S. Garcia Stream 3",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/59tpvr5uek/out/v1/594a532439af49de99b724b76ef5e12e/cenc.mpd"
-    },
-    {
-      "id": "y-rodriguez-vs-s-garcia-s4",
-      "name": "Y. Rodriguez vs S. Garcia Stream 4",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd"
-    },
-    {
-      "id": "y-rodriguez-vs-s-garcia-s5",
-      "name": "Y. Rodriguez vs S. Garcia Stream 5",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://chatgpt.hereisman.net/playlist/62473/load-playlist"
-    },
-    {
-      "id": "y-rodriguez-vs-s-garcia-s6",
-      "name": "Y. Rodriguez vs S. Garcia Stream 6",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/24.m3u8"
-    },
-    {
-      "id": "y-rodriguez-vs-s-garcia-s7",
-      "name": "Y. Rodriguez vs S. Garcia Stream 7",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://chatgpt.hereisman.net/playlist/62466/load-playlist"
-    },
-    {
-      "id": "y-rodriguez-vs-s-garcia-s8",
-      "name": "Y. Rodriguez vs S. Garcia Stream 8",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://chatgpt.hereisman.net/playlist/62471/load-playlist"
-    },
-    {
-      "id": "y-rodriguez-vs-s-garcia-s9",
-      "name": "Y. Rodriguez vs S. Garcia Stream 9",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://chatgpt.hereisman.net/playlist/62472/load-playlist"
-    },
-    {
-      "id": "y-rodriguez-vs-s-garcia-s10",
-      "name": "Y. Rodriguez vs S. Garcia Stream 10",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "http://193.47.62.55/hls/lllll.m3u8"
-    },
-    {
-      "id": "y-rodriguez-vs-s-garcia-s11",
-      "name": "Y. Rodriguez vs S. Garcia Stream 11",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/9v8cttmhcw/out/v1/df4c5196e3d74e7d8f484fc25d9034f1/cenc.mpd"
     },
     {
       "id": "australia-vs-new-zealand-s1",
@@ -305,11 +144,67 @@
       "link": "https://live.msnetworks.net/ptv-sports/master.m3u8"
     },
     {
-      "id": "hur-vs-hea",
-      "name": "HUR vs HEA",
+      "id": "ilt20-vs-ilt20-s1",
+      "name": "ILT20 vs ILT20 Stream 1",
       "status": "UPCOMING",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://no_link.m3u8"
+      "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/sxmlj6mksv/out/v1/a28e7fc8fe36481080877fb6290fcaef/cenc.mpd"
+    },
+    {
+      "id": "ilt20-vs-ilt20-s2",
+      "name": "ILT20 vs ILT20 Stream 2",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd"
+    },
+    {
+      "id": "ilt20-vs-ilt20-s3",
+      "name": "ILT20 vs ILT20 Stream 3",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd"
+    },
+    {
+      "id": "ilt20-vs-ilt20-s4",
+      "name": "ILT20 vs ILT20 Stream 4",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/sxmlj6mksv/out/v1/a28e7fc8fe36481080877fb6290fcaef/cenc.mpd"
+    },
+    {
+      "id": "ilt20-vs-ilt20-s5",
+      "name": "ILT20 vs ILT20 Stream 5",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://cdn03lhr-n.tamashaweb.com:8087/appcast/ILT-S05-SVOD-abr/playlist.m3u8"
+    },
+    {
+      "id": "ilt20-vs-ilt20-s6",
+      "name": "ILT20 vs ILT20 Stream 6",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://amssandbrix.sandbrix.live/sandbrix/streams/JoLpoIfXtZdMMVVJ791008995728.m3u8"
+    },
+    {
+      "id": "ilt20-vs-ilt20-s7",
+      "name": "ILT20 vs ILT20 Stream 7",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "http://103.205.132.29:8081/Unite8-sports-1/index.m3u8"
+    },
+    {
+      "id": "ilt20-vs-ilt20-s8",
+      "name": "ILT20 vs ILT20 Stream 8",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd"
+    },
+    {
+      "id": "ilt20-vs-ilt20-s9",
+      "name": "ILT20 vs ILT20 Stream 9",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd"
     },
     {
       "id": "ind-vs-sl-s1",
@@ -429,13 +324,6 @@
       "status": "UPCOMING",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
       "link": "https://sonyeventsglobal.akamaized.net/hls/live/2120301/criclive1512/ENG/std_lrh-800300010.m3u8"
-    },
-    {
-      "id": "sa-vs-eng",
-      "name": "SA vs ENG",
-      "status": "UPCOMING",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://no_link.m3u8"
     },
     {
       "id": "sa-w-vs-ind-w-s1",
@@ -585,6 +473,125 @@
       "link": "http://162.251.160.53:8089/PAKvsWIWomen/index.m3u8"
     },
     {
+      "id": "ajax-vs-getafe",
+      "name": "Ajax vs Getafe",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://no_link.m3u8"
+    },
+    {
+      "id": "al-hilal-vs-abha",
+      "name": "Al-Hilal vs Abha",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://no_link.m3u8"
+    },
+    {
+      "id": "al-khaleej-vs-diriyah",
+      "name": "Al-Khaleej vs Diriyah",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://no_link.m3u8"
+    },
+    {
+      "id": "al-riyadh-vs-al-ittihad",
+      "name": "Al-Riyadh vs Al-Ittihad",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://no_link.m3u8"
+    },
+    {
+      "id": "andorra-vs-tenerife",
+      "name": "Andorra vs Tenerife",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://no_link.m3u8"
+    },
+    {
+      "id": "atalanta-vs-mj-llby",
+      "name": "Atalanta vs Mjällby",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://no_link.m3u8"
+    },
+    {
+      "id": "benfica-vs-tondela",
+      "name": "Benfica vs Tondela",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://no_link.m3u8"
+    },
+    {
+      "id": "borac-vs-riga",
+      "name": "Borac vs Riga",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://no_link.m3u8"
+    },
+    {
+      "id": "braga-vs-egnatia",
+      "name": "Braga vs Egnatia",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://no_link.m3u8"
+    },
+    {
+      "id": "crewe-vs-salford",
+      "name": "Crewe vs Salford",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://no_link.m3u8"
+    },
+    {
+      "id": "crvena-zvezda-vs-trabzonspor",
+      "name": "Crvena zvezda vs Trabzonspor",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://no_link.m3u8"
+    },
+    {
+      "id": "cska-sofia-vs-thun",
+      "name": "CSKA Sofia vs Thun",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://no_link.m3u8"
+    },
+    {
+      "id": "c-diz-vs-sporting",
+      "name": "Cádiz vs Sporting",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://no_link.m3u8"
+    },
+    {
+      "id": "fleetwood-vs-everton",
+      "name": "Fleetwood vs Everton",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://no_link.m3u8"
+    },
+    {
+      "id": "gent-vs-brann",
+      "name": "Gent vs Brann",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://no_link.m3u8"
+    },
+    {
+      "id": "granada-vs-athletic-club",
+      "name": "Granada vs Athletic Club",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://no_link.m3u8"
+    },
+    {
+      "id": "inter-vs-agf",
+      "name": "Inter vs AGF",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://no_link.m3u8"
+    },
+    {
       "id": "isl-vs-isl-s1",
       "name": "ISL vs ISL Stream 1",
       "status": "UPCOMING",
@@ -604,6 +611,132 @@
       "status": "UPCOMING",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
       "link": "http://193.47.62.41/hls/JRRRAAAAAQ.m3u8"
+    },
+    {
+      "id": "jablonec-vs-iberia",
+      "name": "Jablonec vs Iberia",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://no_link.m3u8"
+    },
+    {
+      "id": "kauno-algiris-vs-freiburg",
+      "name": "Kauno Žalgiris vs Freiburg",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://no_link.m3u8"
+    },
+    {
+      "id": "leiria-vs-porto",
+      "name": "Leiria vs Porto",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://no_link.m3u8"
+    },
+    {
+      "id": "lugano-vs-sint-truiden",
+      "name": "Lugano vs Sint-Truiden",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://no_link.m3u8"
+    },
+    {
+      "id": "midtjylland-vs-hajduk",
+      "name": "Midtjylland vs Hajduk",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://no_link.m3u8"
+    },
+    {
+      "id": "monaco-vs-lincoln-ri",
+      "name": "Monaco vs Lincoln RI",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://no_link.m3u8"
+    },
+    {
+      "id": "nordsj-lland-vs-kups",
+      "name": "Nordsjælland vs KuPS",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://no_link.m3u8"
+    },
+    {
+      "id": "pafos-vs-heart",
+      "name": "Pafos vs Heart",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://no_link.m3u8"
+    },
+    {
+      "id": "panathinaikos-vs-brighton",
+      "name": "Panathinaikos vs Brighton",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://no_link.m3u8"
+    },
+    {
+      "id": "real-vila-vs-real-madrid",
+      "name": "Real Ávila vs Real Madrid",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://no_link.m3u8"
+    },
+    {
+      "id": "sydney-fc-vs-perth-glory",
+      "name": "Sydney FC vs Perth Glory",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://no_link.m3u8"
+    },
+    {
+      "id": "twente-vs-kairat",
+      "name": "Twente vs Kairat",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://no_link.m3u8"
+    },
+    {
+      "id": "u-craiova-vs-k-benhavn",
+      "name": "U. Craiova vs København",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://no_link.m3u8"
+    },
+    {
+      "id": "76ers-vs-maverick",
+      "name": "76ers vs Maverick",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://no_link.m3u8"
+    },
+    {
+      "id": "aew-vs-aew-s1",
+      "name": "AEW vs AEW Stream 1",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd"
+    },
+    {
+      "id": "aew-vs-aew-s2",
+      "name": "AEW vs AEW Stream 2",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd"
+    },
+    {
+      "id": "aew-vs-aew-s3",
+      "name": "AEW vs AEW Stream 3",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://chatgpt.hereisman.net/playlist/54227/load-playlist.m3u8"
+    },
+    {
+      "id": "chargers-vs-49er",
+      "name": "Chargers vs 49er",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://no_link.m3u8"
     },
     {
       "id": "formula-1-vs-formula-1-s1",
@@ -725,11 +858,25 @@
       "link": "http://193.47.62.50/hls/HHHHRAAA.m3u8"
     },
     {
+      "id": "nuggets-vs-hawk",
+      "name": "Nuggets vs Hawk",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://no_link.m3u8"
+    },
+    {
       "id": "one-friday-fights-vs-one-friday-fight",
       "name": "One Friday Fights vs One Friday Fight",
       "status": "UPCOMING",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
       "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/kkfdbi2d1c/out/v1/a5b9b32dafd5499688240287ef8c9b90/cenc.mpd"
+    },
+    {
+      "id": "pacers-vs-trail-blazer",
+      "name": "Pacers vs Trail Blazer",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://no_link.m3u8"
     },
     {
       "id": "smackdown-vs-smackdown-s1",
@@ -814,6 +961,83 @@
       "status": "UPCOMING",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
       "link": "https://edgestream2.pro/hls/zeuryuegn48.m3u8?"
+    },
+    {
+      "id": "y-rodriguez-vs-s-garcia-s1",
+      "name": "Y. Rodriguez vs S. Garcia Stream 1",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/61pvjlznzc/out/v1/46f0da09d2bc42fead033b5743218008/cenc.mpd"
+    },
+    {
+      "id": "y-rodriguez-vs-s-garcia-s2",
+      "name": "Y. Rodriguez vs S. Garcia Stream 2",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zv4fnkrrix/out/v1/5cb72377d0834bb68d7bd178dc413118/cenc.mpd"
+    },
+    {
+      "id": "y-rodriguez-vs-s-garcia-s3",
+      "name": "Y. Rodriguez vs S. Garcia Stream 3",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/59tpvr5uek/out/v1/594a532439af49de99b724b76ef5e12e/cenc.mpd"
+    },
+    {
+      "id": "y-rodriguez-vs-s-garcia-s4",
+      "name": "Y. Rodriguez vs S. Garcia Stream 4",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd"
+    },
+    {
+      "id": "y-rodriguez-vs-s-garcia-s5",
+      "name": "Y. Rodriguez vs S. Garcia Stream 5",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://chatgpt.hereisman.net/playlist/62473/load-playlist"
+    },
+    {
+      "id": "y-rodriguez-vs-s-garcia-s6",
+      "name": "Y. Rodriguez vs S. Garcia Stream 6",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/24.m3u8"
+    },
+    {
+      "id": "y-rodriguez-vs-s-garcia-s7",
+      "name": "Y. Rodriguez vs S. Garcia Stream 7",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://chatgpt.hereisman.net/playlist/62466/load-playlist"
+    },
+    {
+      "id": "y-rodriguez-vs-s-garcia-s8",
+      "name": "Y. Rodriguez vs S. Garcia Stream 8",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://chatgpt.hereisman.net/playlist/62471/load-playlist"
+    },
+    {
+      "id": "y-rodriguez-vs-s-garcia-s9",
+      "name": "Y. Rodriguez vs S. Garcia Stream 9",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://chatgpt.hereisman.net/playlist/62472/load-playlist"
+    },
+    {
+      "id": "y-rodriguez-vs-s-garcia-s10",
+      "name": "Y. Rodriguez vs S. Garcia Stream 10",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "http://193.47.62.55/hls/lllll.m3u8"
+    },
+    {
+      "id": "y-rodriguez-vs-s-garcia-s11",
+      "name": "Y. Rodriguez vs S. Garcia Stream 11",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/9v8cttmhcw/out/v1/df4c5196e3d74e7d8f484fc25d9034f1/cenc.mpd"
     },
     {
       "id": "ilt-t20-vs-ilt-t20-s1",
@@ -970,69 +1194,6 @@
       "link": "https://livetv.hotstar.com/mp1/gec-india-1540065782/fce958099ca84fc3b980e651a4a668a8/index.mpd"
     },
     {
-      "id": "ilt20-vs-ilt20-s1",
-      "name": "ILT20 vs ILT20 Stream 1",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/sxmlj6mksv/out/v1/a28e7fc8fe36481080877fb6290fcaef/cenc.mpd"
-    },
-    {
-      "id": "ilt20-vs-ilt20-s2",
-      "name": "ILT20 vs ILT20 Stream 2",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd"
-    },
-    {
-      "id": "ilt20-vs-ilt20-s3",
-      "name": "ILT20 vs ILT20 Stream 3",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd"
-    },
-    {
-      "id": "ilt20-vs-ilt20-s4",
-      "name": "ILT20 vs ILT20 Stream 4",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/sxmlj6mksv/out/v1/a28e7fc8fe36481080877fb6290fcaef/cenc.mpd"
-    },
-    {
-      "id": "ilt20-vs-ilt20-s5",
-      "name": "ILT20 vs ILT20 Stream 5",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://cdn03lhr-n.tamashaweb.com:8087/appcast/ILT-S05-SVOD-abr/playlist.m3u8"
-    },
-    {
-      "id": "ilt20-vs-ilt20-s6",
-      "name": "ILT20 vs ILT20 Stream 6",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://amssandbrix.sandbrix.live/sandbrix/streams/JoLpoIfXtZdMMVVJ791008995728.m3u8"
-    },
-    {
-      "id": "ilt20-vs-ilt20-s7",
-      "name": "ILT20 vs ILT20 Stream 7",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "http://103.205.132.29:8081/Unite8-sports-1/index.m3u8"
-    },
-    {
-      "id": "ilt20-vs-ilt20-s8",
-      "name": "ILT20 vs ILT20 Stream 8",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://d1iwj24qiokrul.cloudfront.net/live/media/Zee_Zest_SD/dash/Zee_Zest_SD.mpd"
-    },
-    {
-      "id": "ilt20-vs-ilt20-s9",
-      "name": "ILT20 vs ILT20 Stream 9",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://d1iwj24qiokrul.cloudfront.net/live/media/Unite8_Sports_1_HD/dash/Unite8_Sports_1_HD.mpd"
-    },
-    {
       "id": "ipl-auction-2027-vs-ipl-auction-2027-s1",
       "name": "IPL Auction 2027 vs IPL Auction 2027 Stream 1",
       "status": "ENDED",
@@ -1117,132 +1278,6 @@
       "link": "http://193.47.62.50/hls/PPPP.m3u8"
     },
     {
-      "id": "al-fateh-vs-al-kholood-s1",
-      "name": "Al-Fateh vs Al-Kholood Stream 1",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://live3979.zundrixmediapipeline.com/live/channel18.m3u8"
-    },
-    {
-      "id": "al-fateh-vs-al-kholood-s2",
-      "name": "Al-Fateh vs Al-Kholood Stream 2",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "http://193.47.62.41/hls/JRRRAAAAAQQQ.m3u8"
-    },
-    {
-      "id": "al-fayha-vs-al-nassr-s1",
-      "name": "Al-Fayha vs Al-Nassr Stream 1",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/krutqlgdkg/out/v1/23e45d438edf4c71a591a10c13227cb4/cenc.mpd"
-    },
-    {
-      "id": "al-fayha-vs-al-nassr-s2",
-      "name": "Al-Fayha vs Al-Nassr Stream 2",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd"
-    },
-    {
-      "id": "al-fayha-vs-al-nassr-s3",
-      "name": "Al-Fayha vs Al-Nassr Stream 3",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd"
-    },
-    {
-      "id": "al-fayha-vs-al-nassr-s4",
-      "name": "Al-Fayha vs Al-Nassr Stream 4",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd"
-    },
-    {
-      "id": "al-fayha-vs-al-nassr-s5",
-      "name": "Al-Fayha vs Al-Nassr Stream 5",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "http://193.47.62.41/hls/HIIIIA.m3u8"
-    },
-    {
-      "id": "al-shabab-vs-neom-s1",
-      "name": "Al-Shabab vs Neom Stream 1",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://live3979.zundrixmediapipeline.com/live/channel16.m3u8"
-    },
-    {
-      "id": "al-shabab-vs-neom-s2",
-      "name": "Al-Shabab vs Neom Stream 2",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "http://193.47.62.41/hls/HHVV.m3u8"
-    },
-    {
-      "id": "arosa-vs-atl-tico-madrid-s1",
-      "name": "Arosa vs Atlético Madrid Stream 1",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd"
-    },
-    {
-      "id": "arosa-vs-atl-tico-madrid-s2",
-      "name": "Arosa vs Atlético Madrid Stream 2",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd"
-    },
-    {
-      "id": "arosa-vs-atl-tico-madrid-s3",
-      "name": "Arosa vs Atlético Madrid Stream 3",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/p5rnundgr3/out/v1/fb07cc593c2345dcabbbd72fa248075d/cenc.mpd"
-    },
-    {
-      "id": "arosa-vs-atl-tico-madrid-s4",
-      "name": "Arosa vs Atlético Madrid Stream 4",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://chatgpt.hereisman.net/playlist/62739/load-playlist.m3u8"
-    },
-    {
-      "id": "arosa-vs-atl-tico-madrid-s5",
-      "name": "Arosa vs Atlético Madrid Stream 5",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "http://193.47.62.43/hls/GRRR.m3u8"
-    },
-    {
-      "id": "bayern-vs-fc-barcelona-s1",
-      "name": "Bayern vs FC Barcelona Stream 1",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/6voklgzpgl/out/v1/2942e8ebeeb547e594a23cc2e2104469/cenc.mpd"
-    },
-    {
-      "id": "bayern-vs-fc-barcelona-s2",
-      "name": "Bayern vs FC Barcelona Stream 2",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://vi-cache02.atnicdn.com/live/edsche/viya_espn_deportes_hd/dash/viya_espn_deportes_hd.mpd"
-    },
-    {
-      "id": "bayern-vs-fc-barcelona-s3",
-      "name": "Bayern vs FC Barcelona Stream 3",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "http://193.47.62.43/hls/IPPPQ.m3u8"
-    },
-    {
-      "id": "borneo-vs-ratchaburi",
-      "name": "Borneo vs Ratchaburi",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "http://193.47.62.41/hls/JRRRAAAAA.m3u8"
-    },
-    {
       "id": "bundesliga-conference-vs-bundesliga-conference-s1",
       "name": "Bundesliga Conference vs Bundesliga Conference Stream 1",
       "status": "ENDED",
@@ -1255,83 +1290,6 @@
       "status": "ENDED",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
       "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cu3r593vpq/out/v1/89e94d13a5d0433dbfa8bc0d9336b3dd/cenc.mpd"
-    },
-    {
-      "id": "castell-n-vs-albacete-s1",
-      "name": "Castellón vs Albacete Stream 1",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "http://193.47.62.43/hls/HYHYHYAAQ.m3u8"
-    },
-    {
-      "id": "castell-n-vs-albacete-s2",
-      "name": "Castellón vs Albacete Stream 2",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://tg1v0gr3uomttgr31hct1gczdgp3pptwzc3jt.100ycdn.com/live1.quickscoreboardz.com/live/channel6/playlist.m3u8"
-    },
-    {
-      "id": "crystal-palace-vs-sunderland-s1",
-      "name": "Crystal Palace vs Sunderland Stream 1",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash-sd/enc/frrwv8zzai/out/v1/7bb3f873643a453aa87f2e232a48949d/cenc-sd.mpd"
-    },
-    {
-      "id": "crystal-palace-vs-sunderland-s2",
-      "name": "Crystal Palace vs Sunderland Stream 2",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jeao2myqv9/out/v1/1d8af3b0c51c4ad5a31a1103d83b1115/cenc.mpd"
-    },
-    {
-      "id": "crystal-palace-vs-sunderland-s3",
-      "name": "Crystal Palace vs Sunderland Stream 3",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd"
-    },
-    {
-      "id": "crystal-palace-vs-sunderland-s4",
-      "name": "Crystal Palace vs Sunderland Stream 4",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd"
-    },
-    {
-      "id": "crystal-palace-vs-sunderland-s5",
-      "name": "Crystal Palace vs Sunderland Stream 5",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd"
-    },
-    {
-      "id": "crystal-palace-vs-sunderland-s6",
-      "name": "Crystal Palace vs Sunderland Stream 6",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/9e4f61cf-9e38-415d-baf4-efc2bb03d386/master.m3u8"
-    },
-    {
-      "id": "crystal-palace-vs-sunderland-s7",
-      "name": "Crystal Palace vs Sunderland Stream 7",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://chatgpt.hereisman.net/playlist/62735/load-playlist.m3u8"
-    },
-    {
-      "id": "crystal-palace-vs-sunderland-s8",
-      "name": "Crystal Palace vs Sunderland Stream 8",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "http://193.47.62.47/hls/LDDDDA.m3u8"
-    },
-    {
-      "id": "c-ng-an-hcmc-vs-kuching",
-      "name": "Công An HCMC vs Kuching",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "http://193.47.62.41/hls/JRRRAA.m3u8"
     },
     {
       "id": "epl-goal-rush-vs-epl-goal-rush-s1",
@@ -1353,447 +1311,6 @@
       "status": "ENDED",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
       "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0iwgxxpom8/out/v1/49b9096551ac475ea0d69e6705a6e954/cenc.mpd"
-    },
-    {
-      "id": "gil-vicente-vs-braga",
-      "name": "Gil Vicente vs Braga",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://no_link.m3u8"
-    },
-    {
-      "id": "girona-vs-alav-s1",
-      "name": "Girona vs Alavé Stream 1",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pnlqageszq/out/v1/ed01036b32ae4e92ac85b6f9ba3e6230/cenc.mpd"
-    },
-    {
-      "id": "girona-vs-alav-s2",
-      "name": "Girona vs Alavé Stream 2",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "http://193.47.62.43/hls/HYHYHYAAQQ.m3u8"
-    },
-    {
-      "id": "hb-k-ge-vs-benfica-s1",
-      "name": "HB Køge vs Benfica Stream 1",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5zlreiia9g/out/v1/f05bf4caca1b4e00965a224a6c8a4061/cenc.mpd"
-    },
-    {
-      "id": "hb-k-ge-vs-benfica-s2",
-      "name": "HB Køge vs Benfica Stream 2",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "http://193.47.62.43/hls/IPPPQQQ.m3u8"
-    },
-    {
-      "id": "hoek-vs-az",
-      "name": "Hoek vs AZ",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "http://193.47.62.43/hls/kkkkAA.m3u8"
-    },
-    {
-      "id": "inter-vs-arsenal-s1",
-      "name": "Inter vs Arsenal Stream 1",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/a8foawrzue/out/v1/caaeca5423a44b73bf98d454bd96d287/cenc.mpd"
-    },
-    {
-      "id": "inter-vs-arsenal-s2",
-      "name": "Inter vs Arsenal Stream 2",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "http://193.47.62.43/hls/IPPPQQ.m3u8"
-    },
-    {
-      "id": "liverpool-vs-bournemouth-s1",
-      "name": "Liverpool vs Bournemouth Stream 1",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/niindptdai/out/v1/1b75b89639d94b01ad1bfdbe4c7e8676/cenc.mpd"
-    },
-    {
-      "id": "liverpool-vs-bournemouth-s2",
-      "name": "Liverpool vs Bournemouth Stream 2",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bgjzbauvth/out/v1/808c000b9fc94d62aec1603685c0e172/cenc.mpd"
-    },
-    {
-      "id": "liverpool-vs-bournemouth-s3",
-      "name": "Liverpool vs Bournemouth Stream 3",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd"
-    },
-    {
-      "id": "liverpool-vs-bournemouth-s4",
-      "name": "Liverpool vs Bournemouth Stream 4",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd"
-    },
-    {
-      "id": "liverpool-vs-bournemouth-s5",
-      "name": "Liverpool vs Bournemouth Stream 5",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd"
-    },
-    {
-      "id": "liverpool-vs-bournemouth-s6",
-      "name": "Liverpool vs Bournemouth Stream 6",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://chatgpt.hereisman.net/playlist/62738/load-playlist.m3u8"
-    },
-    {
-      "id": "liverpool-vs-bournemouth-s7",
-      "name": "Liverpool vs Bournemouth Stream 7",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/1ee56778-e8b1-4ee4-ad5d-96323b4cb45a/master.m3u8"
-    },
-    {
-      "id": "liverpool-vs-bournemouth-s8",
-      "name": "Liverpool vs Bournemouth Stream 8",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://chatgpt.hereisman.net/playlist/62736/load-playlist.m3u8"
-    },
-    {
-      "id": "liverpool-vs-bournemouth-s9",
-      "name": "Liverpool vs Bournemouth Stream 9",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "http://193.47.62.56/hls/LDDDD.m3u8"
-    },
-    {
-      "id": "lyonnes-vs-h-cken-s1",
-      "name": "Lyonnes vs Häcken Stream 1",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cu41sde26i/out/v1/aed4f232ad7749878a30d3d7740508f4/cenc.mpd"
-    },
-    {
-      "id": "lyonnes-vs-h-cken-s2",
-      "name": "Lyonnes vs Häcken Stream 2",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "http://193.47.62.43/hls/J666.m3u8"
-    },
-    {
-      "id": "man-city-vs-austria-wien-s1",
-      "name": "Man City vs Austria Wien Stream 1",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ux2rlyxehh/out/v1/c4863ad874af46e7be196d43be16024b/cenc.mpd"
-    },
-    {
-      "id": "man-city-vs-austria-wien-s2",
-      "name": "Man City vs Austria Wien Stream 2",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "http://193.47.62.43/hls/IPPPQQQQQ.m3u8"
-    },
-    {
-      "id": "manila-digger-vs-buriram",
-      "name": "Manila Digger vs Buriram",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "http://193.47.62.41/hls/JRRRAAA.m3u8"
-    },
-    {
-      "id": "mirand-s-vs-deportivo-s1",
-      "name": "Mirandés vs Deportivo Stream 1",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://live3979.zundrixmediapipeline.com/live/channel11.m3u8"
-    },
-    {
-      "id": "mirand-s-vs-deportivo-s2",
-      "name": "Mirandés vs Deportivo Stream 2",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "http://193.47.62.43/hls/GRRRA.m3u8"
-    },
-    {
-      "id": "napoli-vs-fiorentina-s1",
-      "name": "Napoli vs Fiorentina Stream 1",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wfc0l9dv2j/out/v1/a6ac0ce2018b4ad1a43179e24096dcdc/cenc.mpd"
-    },
-    {
-      "id": "napoli-vs-fiorentina-s2",
-      "name": "Napoli vs Fiorentina Stream 2",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/4zomejgnew/out/v1/aaaab12c95924d80a77f87f7c745782a/cenc.mpd"
-    },
-    {
-      "id": "napoli-vs-fiorentina-s3",
-      "name": "Napoli vs Fiorentina Stream 3",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/psglmrqhrv/out/v1/8d4c0885ce1e4e8c8f85c11378b433f7/cenc.mpd"
-    },
-    {
-      "id": "napoli-vs-fiorentina-s4",
-      "name": "Napoli vs Fiorentina Stream 4",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd"
-    },
-    {
-      "id": "napoli-vs-fiorentina-s5",
-      "name": "Napoli vs Fiorentina Stream 5",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd"
-    },
-    {
-      "id": "napoli-vs-fiorentina-s6",
-      "name": "Napoli vs Fiorentina Stream 6",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd"
-    },
-    {
-      "id": "napoli-vs-fiorentina-s7",
-      "name": "Napoli vs Fiorentina Stream 7",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://live03p-seg.msf.cdn.mediaset.net/live/ch-i1/i1-dash-widevine.isml/manifest.mpd"
-    },
-    {
-      "id": "napoli-vs-fiorentina-s8",
-      "name": "Napoli vs Fiorentina Stream 8",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://chatgpt.hereisman.net/playlist/62737/load-playlist.m3u8"
-    },
-    {
-      "id": "napoli-vs-fiorentina-s9",
-      "name": "Napoli vs Fiorentina Stream 9",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "http://193.47.62.43/hls/GRRRAAAAQ.m3u8"
-    },
-    {
-      "id": "oh-leuven-vs-chelsea-s1",
-      "name": "OH Leuven vs Chelsea Stream 1",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/szyotqx1eh/out/v1/84ed01b3fce44e8d9b4612df7f6a3c88/cenc.mpd"
-    },
-    {
-      "id": "oh-leuven-vs-chelsea-s2",
-      "name": "OH Leuven vs Chelsea Stream 2",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "http://193.47.62.43/hls/IPPPQQQQ.m3u8"
-    },
-    {
-      "id": "psg-vs-juventu-s1",
-      "name": "PSG vs Juventu Stream 1",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/x34fbacgg4/out/v1/146c00deaf9145118dfe7c26a04c9702/cenc.mpd"
-    },
-    {
-      "id": "psg-vs-juventu-s2",
-      "name": "PSG vs Juventu Stream 2",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "http://193.47.62.43/hls/J666A.m3u8"
-    },
-    {
-      "id": "psg-vs-sundown-s1",
-      "name": "PSG vs Sundown Stream 1",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd"
-    },
-    {
-      "id": "psg-vs-sundown-s2",
-      "name": "PSG vs Sundown Stream 2",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/o2vy4aahsh/out/v1/e293c932745a44dcaf897573dfc53532/cenc.mpd"
-    },
-    {
-      "id": "psg-vs-sundown-s3",
-      "name": "PSG vs Sundown Stream 3",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd"
-    },
-    {
-      "id": "psg-vs-sundown-s4",
-      "name": "PSG vs Sundown Stream 4",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd"
-    },
-    {
-      "id": "psg-vs-sundown-s5",
-      "name": "PSG vs Sundown Stream 5",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "http://193.47.62.44/hls/FYYYY.m3u8"
-    },
-    {
-      "id": "psv-vs-vitesse-s1",
-      "name": "PSV vs Vitesse Stream 1",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/rgilyeubta/out/v1/09a67027b18f4fd78aaa3794a2aacfe8/cenc.mpd"
-    },
-    {
-      "id": "psv-vs-vitesse-s2",
-      "name": "PSV vs Vitesse Stream 2",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd"
-    },
-    {
-      "id": "psv-vs-vitesse-s3",
-      "name": "PSV vs Vitesse Stream 3",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "http://193.47.62.43/hls/GRRRAAAA.m3u8"
-    },
-    {
-      "id": "r-majadahonda-vs-osasuna-s1",
-      "name": "R. Majadahonda vs Osasuna Stream 1",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://live3979.zundrixmediapipeline.com/live/channel17.m3u8"
-    },
-    {
-      "id": "r-majadahonda-vs-osasuna-s2",
-      "name": "R. Majadahonda vs Osasuna Stream 2",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "http://193.47.62.43/hls/GRRRAA.m3u8"
-    },
-    {
-      "id": "reus-vs-real-sociedad-s1",
-      "name": "Reus vs Real Sociedad Stream 1",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/crhl4o4raj/out/v1/98a7523f64984f9f980ada00be762e8f/cenc.mpd"
-    },
-    {
-      "id": "reus-vs-real-sociedad-s2",
-      "name": "Reus vs Real Sociedad Stream 2",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd"
-    },
-    {
-      "id": "reus-vs-real-sociedad-s3",
-      "name": "Reus vs Real Sociedad Stream 3",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "http://193.47.62.43/hls/HYHYHYAAQQQ.m3u8"
-    },
-    {
-      "id": "reus-vs-real-sociedad-s4",
-      "name": "Reus vs Real Sociedad Stream 4",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://live3979.zundrixmediapipeline.com/live/channel24.m3u8"
-    },
-    {
-      "id": "roma-vs-real-madrid-s1",
-      "name": "Roma vs Real Madrid Stream 1",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ii9zzs2gfz/out/v1/13298ed0df0547aa88fc827cb26fa50f/cenc.mpd"
-    },
-    {
-      "id": "roma-vs-real-madrid-s2",
-      "name": "Roma vs Real Madrid Stream 2",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "http://193.47.62.43/hls/IPPP.m3u8"
-    },
-    {
-      "id": "sant-andreu-vs-valencia-s1",
-      "name": "Sant Andreu vs Valencia Stream 1",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/3sybiev5rk/out/v1/2bb042bcfa6e453497c5c006b064c600/cenc.mpd"
-    },
-    {
-      "id": "sant-andreu-vs-valencia-s2",
-      "name": "Sant Andreu vs Valencia Stream 2",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://chatgpt.hereisman.net/playlist/62740/load-playlist.m3u8"
-    },
-    {
-      "id": "sant-andreu-vs-valencia-s3",
-      "name": "Sant Andreu vs Valencia Stream 3",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://live3979.zundrixmediapipeline.com/live/channel21.m3u8"
-    },
-    {
-      "id": "sant-andreu-vs-valencia-s4",
-      "name": "Sant Andreu vs Valencia Stream 4",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "http://193.47.62.43/hls/GRRRAAA.m3u8"
-    },
-    {
-      "id": "servette-fccf-vs-pari-s1",
-      "name": "Servette FCCF vs Pari Stream 1",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/uprxozywev/out/v1/b740972806324af6ae5a51f06537639c/cenc.mpd"
-    },
-    {
-      "id": "servette-fccf-vs-pari-s2",
-      "name": "Servette FCCF vs Pari Stream 2",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "http://193.47.62.43/hls/J666AA.m3u8"
-    },
-    {
-      "id": "sporting-vs-atletico-s1",
-      "name": "Sporting vs Atletico Stream 1",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd"
-    },
-    {
-      "id": "sporting-vs-atletico-s2",
-      "name": "Sporting vs Atletico Stream 2",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://bl.rutube.ru/livestream/05550e441b09aeec53e60de66b6c47bf/index.m3u8"
-    },
-    {
-      "id": "sporting-vs-atletico-s3",
-      "name": "Sporting vs Atletico Stream 3",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd"
-    },
-    {
-      "id": "sporting-vs-atletico-s4",
-      "name": "Sporting vs Atletico Stream 4",
-      "status": "ENDED",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd"
     },
     {
       "id": "the-golazo-show-vs-the-golazo-show-s1",
