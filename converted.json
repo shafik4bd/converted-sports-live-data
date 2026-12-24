@@ -1,203 +1,140 @@
 {
-  "lastUpdated": "2026-12-24T12:46:58Z",
-  "totalStreams": 245,
-  "liveCount": 5,
+  "lastUpdated": "2026-12-24T19:26:52Z",
+  "totalStreams": 279,
+  "liveCount": 6,
   "channels": [
+    {
+      "id": "jack-paul-vs-cedric-doumbe-s1",
+      "name": "Jack Paul vs Cedric Doumbe Stream 1",
+      "status": "LIVE",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/zmepnd4czt/out/v1/2455e72e9cc742eea0288afee0621677/cenc.mpd?"
+    },
+    {
+      "id": "jack-paul-vs-cedric-doumbe-s2",
+      "name": "Jack Paul vs Cedric Doumbe Stream 2",
+      "status": "LIVE",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://chatgpt.hereisman.net/playlist/63383/load-playlist-multi?&.m3u8"
+    },
+    {
+      "id": "jack-paul-vs-cedric-doumbe-s3",
+      "name": "Jack Paul vs Cedric Doumbe Stream 3",
+      "status": "LIVE",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://chatgpt.hereisman.net/playlist/63381/load-playlist-multi?&.m3u8"
+    },
+    {
+      "id": "jack-paul-vs-cedric-doumbe-s4",
+      "name": "Jack Paul vs Cedric Doumbe Stream 4",
+      "status": "LIVE",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://chatgpt.hereisman.net/playlist/63382/load-playlist-multi?&.m3u8"
+    },
+    {
+      "id": "jack-paul-vs-cedric-doumbe-s5",
+      "name": "Jack Paul vs Cedric Doumbe Stream 5",
+      "status": "LIVE",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "http://193.47.62.44/hls/LLLL.m3u8"
+    },
+    {
+      "id": "tulane-green-wave-vs-wyoming-cowboys",
+      "name": "Tulane Green Wave vs Wyoming Cowboys",
+      "status": "LIVE",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://playztv.pages.dev/sss/index.m3u8"
+    },
+    {
+      "id": "philadelphia-eagles-vs-houston-texans-s1",
+      "name": "Philadelphia Eagles vs Houston Texans Stream 1",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd"
+    },
+    {
+      "id": "philadelphia-eagles-vs-houston-texans-s2",
+      "name": "Philadelphia Eagles vs Houston Texans Stream 2",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd"
+    },
+    {
+      "id": "philadelphia-eagles-vs-houston-texans-s3",
+      "name": "Philadelphia Eagles vs Houston Texans Stream 3",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd"
+    },
+    {
+      "id": "philadelphia-eagles-vs-houston-texans-s4",
+      "name": "Philadelphia Eagles vs Houston Texans Stream 4",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd"
+    },
+    {
+      "id": "philadelphia-eagles-vs-houston-texans-s5",
+      "name": "Philadelphia Eagles vs Houston Texans Stream 5",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd"
+    },
+    {
+      "id": "philadelphia-eagles-vs-houston-texans-s6",
+      "name": "Philadelphia Eagles vs Houston Texans Stream 6",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://khala.futvivosk.com/global/espn5/index.m3u8?token=631dd717e0510d976bc5d16303f2e6a3888936e4-92-1798162220-1798108220"
+    },
+    {
+      "id": "mohammedan-sc-vs-chattogram-city-fc",
+      "name": "Mohammedan SC vs Chattogram City FC",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://playztv.pages.dev/sss/index.m3u8"
+    },
+    {
+      "id": "pwd-sc-vs-bashundhara-kings",
+      "name": "PWD SC vs Bashundhara Kings",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://playztv.pages.dev/sss/index.m3u8"
+    },
+    {
+      "id": "dhaka-wanderers-club-vs-bangladesh-police-fc",
+      "name": "Dhaka Wanderers Club vs Bangladesh Police FC",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://playztv.pages.dev/sss/index.m3u8"
+    },
     {
       "id": "d3-trophy-t20-vs-d3-trophy-t20-s1",
       "name": "D3 Trophy T20 vs D3 Trophy T20 Stream 1",
-      "status": "LIVE",
+      "status": "UPCOMING",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
       "link": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8"
     },
     {
       "id": "d3-trophy-t20-vs-d3-trophy-t20-s2",
       "name": "D3 Trophy T20 vs D3 Trophy T20 Stream 2",
-      "status": "LIVE",
+      "status": "UPCOMING",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
       "link": "https://swapnofilx.duckdns.org/api/live/tsports/live.m3u8"
     },
     {
       "id": "d3-trophy-t20-vs-d3-trophy-t20-s3",
       "name": "D3 Trophy T20 vs D3 Trophy T20 Stream 3",
-      "status": "LIVE",
+      "status": "UPCOMING",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
       "link": "http://103.209.196.22:84/feed1001/index.m3u8"
     },
     {
       "id": "d3-trophy-t20-vs-d3-trophy-t20-s4",
       "name": "D3 Trophy T20 vs D3 Trophy T20 Stream 4",
-      "status": "LIVE",
+      "status": "UPCOMING",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
       "link": "https://in-mc-vod.fancode.com/mumbai/4251687_english_hls_d31e618a5759730_1ta-di_h264/index.m3u8"
-    },
-    {
-      "id": "al-nasr-dubai-vs-khor-fakkan",
-      "name": "Al-Nasr Dubai vs Khor Fakkan",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://playztv.pages.dev/sss/index.m3u8"
-    },
-    {
-      "id": "india-vs-sri-lanka-s1",
-      "name": "India vs Sri Lanka Stream 1",
-      "status": "UPCOMING",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd"
-    },
-    {
-      "id": "india-vs-sri-lanka-s2",
-      "name": "India vs Sri Lanka Stream 2",
-      "status": "UPCOMING",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://sportsbite.org/selfhost/cdn/s-20b23cf8a3f83e86e198.m3u8?cdn=1"
-    },
-    {
-      "id": "india-vs-sri-lanka-s3",
-      "name": "India vs Sri Lanka Stream 3",
-      "status": "UPCOMING",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lpma4bgdgw/out/v1/02cd0765d7ab4486a74a716836471b09/cenc.mpd"
-    },
-    {
-      "id": "india-vs-sri-lanka-s4",
-      "name": "India vs Sri Lanka Stream 4",
-      "status": "UPCOMING",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd?"
-    },
-    {
-      "id": "india-vs-sri-lanka-s5",
-      "name": "India vs Sri Lanka Stream 5",
-      "status": "UPCOMING",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/f4pm4mh8bt/out/v1/1816160ed1f84e608959b848490b5e2e/cenc.mpd"
-    },
-    {
-      "id": "india-vs-sri-lanka-s6",
-      "name": "India vs Sri Lanka Stream 6",
-      "status": "UPCOMING",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://multiregion-asia-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
-    },
-    {
-      "id": "india-vs-sri-lanka-s7",
-      "name": "India vs Sri Lanka Stream 7",
-      "status": "UPCOMING",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://livetv.hotstar.com/mp1/gec-india-1540068250/1d0752e2f605404886fec4ab49cc3350/index.mpd?"
-    },
-    {
-      "id": "india-vs-sri-lanka-s8",
-      "name": "India vs Sri Lanka Stream 8",
-      "status": "UPCOMING",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://livetv.hotstar.com/mp2/gec-india-1540068298/9f99e1af0bdc465b8a3015e3a1a689d8/index.mpd?"
-    },
-    {
-      "id": "india-vs-sri-lanka-s9",
-      "name": "India vs Sri Lanka Stream 9",
-      "status": "UPCOMING",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://livetv.hotstar.com/mp2/gec-india-1540068325/822fe9161d924f25a8f14d9a4e6f1b34/index.mpd?"
-    },
-    {
-      "id": "india-vs-sri-lanka-s10",
-      "name": "India vs Sri Lanka Stream 10",
-      "status": "UPCOMING",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://livetv.hotstar.com/mp2/gec-india-1540068337/9e957d4aa8054fdfa75a02de6c38e8d0/index.mpd?"
-    },
-    {
-      "id": "india-vs-sri-lanka-s11",
-      "name": "India vs Sri Lanka Stream 11",
-      "status": "UPCOMING",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://livetv.hotstar.com/mp1/gec-india-1540068283/9fdb797729344658957bd7382590c557/index.mpd?"
-    },
-    {
-      "id": "india-vs-sri-lanka-s12",
-      "name": "India vs Sri Lanka Stream 12",
-      "status": "UPCOMING",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8"
-    },
-    {
-      "id": "india-vs-sri-lanka-s13",
-      "name": "India vs Sri Lanka Stream 13",
-      "status": "UPCOMING",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://jcevents.hotstar.com/bpk-tv/3e2fc1dd48093e6be356a1120c941e84/JioHotstar/3e2fc1dd48093e6be356a1120c941e84.m3u8?"
-    },
-    {
-      "id": "india-vs-sri-lanka-s14",
-      "name": "India vs Sri Lanka Stream 14",
-      "status": "UPCOMING",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://jcevents.hotstar.com/bpk-tv/082c75fa2fec61647e9192140d488d30/JioHotstar/082c75fa2fec61647e9192140d488d30.m3u8?"
-    },
-    {
-      "id": "india-vs-sri-lanka-s15",
-      "name": "India vs Sri Lanka Stream 15",
-      "status": "UPCOMING",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://jcevents.hotstar.com/bpk-tv/ee610073191492bdc18f85cafadf2751/JioHotstar/ee610073191492bdc18f85cafadf2751.m3u8?"
-    },
-    {
-      "id": "india-vs-sri-lanka-s16",
-      "name": "India vs Sri Lanka Stream 16",
-      "status": "UPCOMING",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://jcevents.hotstar.com/bpk-tv/b4c84678b55d580d7a9037d265be102f/JioHotstar/b4c84678b55d580d7a9037d265be102f.m3u8?"
-    },
-    {
-      "id": "jack-paul-vs-cedric-doumbe",
-      "name": "Jack Paul vs Cedric Doumbe",
-      "status": "UPCOMING",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://skygo-playz-links.vercel.app/skynz7.mpd"
-    },
-    {
-      "id": "g-ztepe-vs-orum-fk",
-      "name": "Göztepe vs Çorum FK",
-      "status": "UPCOMING",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "http://193.47.62.41/hls/YYYYAAA.m3u8"
-    },
-    {
-      "id": "al-sharjah-vs-al-ain",
-      "name": "Al-Sharjah vs Al-Ain",
-      "status": "UPCOMING",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "http://193.47.62.41/hls/YYYYAA.m3u8"
-    },
-    {
-      "id": "trabzonspor-vs-sebat-spor-kul-b",
-      "name": "Trabzonspor vs Sebat Spor Kulübü",
-      "status": "UPCOMING",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://playztv.pages.dev/sss/index.m3u8"
-    },
-    {
-      "id": "be-ikta-jk-vs-eski-ehirspor",
-      "name": "Beşiktaş JK vs Eskişehirspor",
-      "status": "UPCOMING",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://playztv.pages.dev/sss/index.m3u8"
-    },
-    {
-      "id": "tulane-green-wave-vs-wyoming-cowboys",
-      "name": "Tulane Green Wave vs Wyoming Cowboys",
-      "status": "UPCOMING",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://playztv.pages.dev/sss/index.m3u8"
-    },
-    {
-      "id": "philadelphia-eagles-vs-houston-texans",
-      "name": "Philadelphia Eagles vs Houston Texans",
-      "status": "UPCOMING",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://playztv.pages.dev/sss/index.m3u8"
     },
     {
       "id": "one-vs-one-s1",
@@ -660,6 +597,216 @@
       "status": "UPCOMING",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
       "link": "https://playztv.pages.dev/sss/index.m3u8"
+    },
+    {
+      "id": "india-vs-sri-lanka-s1",
+      "name": "India vs Sri Lanka Stream 1",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "http://193.47.62.41/hls/BBBBA.m3u8"
+    },
+    {
+      "id": "india-vs-sri-lanka-s2",
+      "name": "India vs Sri Lanka Stream 2",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lpma4bgdgw/out/v1/02cd0765d7ab4486a74a716836471b09/cenc.mpd"
+    },
+    {
+      "id": "india-vs-sri-lanka-s3",
+      "name": "India vs Sri Lanka Stream 3",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd?"
+    },
+    {
+      "id": "india-vs-sri-lanka-s4",
+      "name": "India vs Sri Lanka Stream 4",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/f4pm4mh8bt/out/v1/1816160ed1f84e608959b848490b5e2e/cenc.mpd"
+    },
+    {
+      "id": "india-vs-sri-lanka-s5",
+      "name": "India vs Sri Lanka Stream 5",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://multiregion-asia-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
+    },
+    {
+      "id": "india-vs-sri-lanka-s6",
+      "name": "India vs Sri Lanka Stream 6",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://livetv.hotstar.com/mp1/gec-india-1540068250/1d0752e2f605404886fec4ab49cc3350/index.mpd?"
+    },
+    {
+      "id": "india-vs-sri-lanka-s7",
+      "name": "India vs Sri Lanka Stream 7",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://livetv.hotstar.com/mp2/gec-india-1540068298/9f99e1af0bdc465b8a3015e3a1a689d8/index.mpd?"
+    },
+    {
+      "id": "india-vs-sri-lanka-s8",
+      "name": "India vs Sri Lanka Stream 8",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://livetv.hotstar.com/mp2/gec-india-1540068325/822fe9161d924f25a8f14d9a4e6f1b34/index.mpd?"
+    },
+    {
+      "id": "india-vs-sri-lanka-s9",
+      "name": "India vs Sri Lanka Stream 9",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://livetv.hotstar.com/mp2/gec-india-1540068337/9e957d4aa8054fdfa75a02de6c38e8d0/index.mpd?"
+    },
+    {
+      "id": "india-vs-sri-lanka-s10",
+      "name": "India vs Sri Lanka Stream 10",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://livetv.hotstar.com/mp1/gec-india-1540068283/9fdb797729344658957bd7382590c557/index.mpd?"
+    },
+    {
+      "id": "india-vs-sri-lanka-s11",
+      "name": "India vs Sri Lanka Stream 11",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8"
+    },
+    {
+      "id": "india-vs-sri-lanka-s12",
+      "name": "India vs Sri Lanka Stream 12",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://jcevents.hotstar.com/bpk-tv/3e2fc1dd48093e6be356a1120c941e84/JioHotstar/3e2fc1dd48093e6be356a1120c941e84.m3u8?"
+    },
+    {
+      "id": "india-vs-sri-lanka-s13",
+      "name": "India vs Sri Lanka Stream 13",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://jcevents.hotstar.com/bpk-tv/082c75fa2fec61647e9192140d488d30/JioHotstar/082c75fa2fec61647e9192140d488d30.m3u8?"
+    },
+    {
+      "id": "india-vs-sri-lanka-s14",
+      "name": "India vs Sri Lanka Stream 14",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://jcevents.hotstar.com/bpk-tv/ee610073191492bdc18f85cafadf2751/JioHotstar/ee610073191492bdc18f85cafadf2751.m3u8?"
+    },
+    {
+      "id": "india-vs-sri-lanka-s15",
+      "name": "India vs Sri Lanka Stream 15",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://jcevents.hotstar.com/bpk-tv/b4c84678b55d580d7a9037d265be102f/JioHotstar/b4c84678b55d580d7a9037d265be102f.m3u8?"
+    },
+    {
+      "id": "india-vs-sri-lanka-s16",
+      "name": "India vs Sri Lanka Stream 16",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/f95tu57kj6/out/v1/ac67e0b3c82146d3a51211d40a7ca055/cenc.mpd"
+    },
+    {
+      "id": "india-vs-sri-lanka-s17",
+      "name": "India vs Sri Lanka Stream 17",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd"
+    },
+    {
+      "id": "india-vs-sri-lanka-s18",
+      "name": "India vs Sri Lanka Stream 18",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
+    },
+    {
+      "id": "india-vs-sri-lanka-s19",
+      "name": "India vs Sri Lanka Stream 19",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tll6uwepxa/out/v1/a7f67cbb33df46539312956427343886/cenc.mpd"
+    },
+    {
+      "id": "india-vs-sri-lanka-s20",
+      "name": "India vs Sri Lanka Stream 20",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/1sdmi9lmmy/out/v1/079f8e0c6699442c9de4ad5c5bbd3f35/cenc.mpd"
+    },
+    {
+      "id": "india-vs-sri-lanka-s21",
+      "name": "India vs Sri Lanka Stream 21",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://livetv.hotstar.com/mp1/gec-india-1540068247/9a6e7c30f9194cc1a6a6250cedb115fb/index.mpd?"
+    },
+    {
+      "id": "india-vs-sri-lanka-s22",
+      "name": "India vs Sri Lanka Stream 22",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://livetv.hotstar.com/mp1/gec-india-1540068295/5a4eb3ac6e424eef8a30962d2232f80f/index.mpd?"
+    },
+    {
+      "id": "india-vs-sri-lanka-s23",
+      "name": "India vs Sri Lanka Stream 23",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://livetv.hotstar.com/mp1/gec-india-1540068322/6409ab04235d4a0886656913f360c0a7/index.mpd?"
+    },
+    {
+      "id": "india-vs-sri-lanka-s24",
+      "name": "India vs Sri Lanka Stream 24",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://livetv.hotstar.com/mp2/gec-india-1540068334/3468fd902b12418598cabe63585e7efe/index.mpd?"
+    },
+    {
+      "id": "india-vs-sri-lanka-s25",
+      "name": "India vs Sri Lanka Stream 25",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://livetv.hotstar.com/mp2/gec-india-1540068280/e8c0ed405e544793a1f827c477839581/index.mpd?"
+    },
+    {
+      "id": "india-vs-sri-lanka-s26",
+      "name": "India vs Sri Lanka Stream 26",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/index.mpd?"
+    },
+    {
+      "id": "india-vs-sri-lanka-s27",
+      "name": "India vs Sri Lanka Stream 27",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_HD1_BTS/WDVLive/index.mpd?"
+    },
+    {
+      "id": "india-vs-sri-lanka-s28",
+      "name": "India vs Sri Lanka Stream 28",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://live-jiol.cdn.hotstar.com/hls/live/2024725/inallow-indvssl-2026/hin/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026/master_ap.m3u8?a=ns&hdnea=exp=1798198988~acl=/hls/live/2024725/inallow-indvssl-2026/hin/1540089749/15mindvrm010807340e43fd486dbc9edc7289901e4a24december2026~ttl=86400~type=free~data=ip=XaNF2EjDqbeE0GBLIH2lyH-userid=8W4KWRqOhibYtWscoDJbGC2iz5ialLi35dIXGQqbFbfw-did=bYm7mpPZh1EPNLq8IreK7L-cc=in-bl=jhs-ctype=sport_live-de=1-ut=guest-~hmac=a8a64b1b8c71409951272c42a5da023b2d92b162f8312a23a0d0bd194cbeb1a7"
+    },
+    {
+      "id": "india-vs-sri-lanka-s29",
+      "name": "India vs Sri Lanka Stream 29",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://amg01269-amg01269c1-sportstribal-emea-5204.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01269-willowtvfast-willowplus-sportstribalemea/playlist.m3u8"
+    },
+    {
+      "id": "india-vs-sri-lanka-s30",
+      "name": "India vs Sri Lanka Stream 30",
+      "status": "UPCOMING",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://spchown.bondsplive.site/852142/logosp.webp?&e=.m3u8"
     },
     {
       "id": "coventry-city-vs-chelsea",
@@ -1366,7 +1513,7 @@
       "name": "Washington Wizards vs Cleveland Cavaliers Stream 1",
       "status": "FINISHED",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://edge.candyshop.st/live3/tv401910174/index.m3u8?st=w2excuoSzSAx9y7k25djQQ&e=1798090207"
+      "link": "https://playztv.pages.dev/sss/index.m3u8"
     },
     {
       "id": "washington-wizards-vs-cleveland-cavaliers-s2",
@@ -1387,7 +1534,7 @@
       "name": "Atlanta Hawks vs Detroit Pistons Stream 1",
       "status": "FINISHED",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://candyshop.st/live3/tv401910172/index.m3u8?st=-UgK9pTTWO7WBlcpfV0psQ&e=1798090206"
+      "link": "https://playztv.pages.dev/sss/index.m3u8"
     },
     {
       "id": "atlanta-hawks-vs-detroit-pistons-s2",
@@ -1401,7 +1548,7 @@
       "name": "Miami Heat vs Chicago Bulls Stream 1",
       "status": "FINISHED",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://edge2.candyshop.st/live3/tv401910177/index.m3u8?st=awgJDjvJE9WrnbZrSyIX-g&e=1798092007"
+      "link": "https://khala.futvivosk.com/global/nba5/index.m3u8?token=b84c51756521e7e000e9bd248e595a2babd47453-c8-1798162209-1798108209"
     },
     {
       "id": "miami-heat-vs-chicago-bulls-s2",
@@ -1415,7 +1562,7 @@
       "name": "Philadelphia 76ers vs Houston Rockets Stream 1",
       "status": "FINISHED",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://sportsbite.org/selfhost/cdn/s-28f682bd6f9740962cee.m3u8?cdn=1"
+      "link": "https://khala.futvivosk.com/global/nba8/index.m3u8?token=f4e76704c71c53e2bab7b860e4ed4a3f2f4cdd71-65-1798162212-1798108212"
     },
     {
       "id": "philadelphia-76ers-vs-houston-rockets-s2",
@@ -1429,7 +1576,7 @@
       "name": "New York Knicks vs Utah Jazz Stream 1",
       "status": "FINISHED",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://sportsbite.org/selfhost/cdn/s-300a08bda3c7ba2c384e.m3u8?cdn=1"
+      "link": "https://khala.futvivosk.com/global/nba7/index.m3u8?token=ee27c0963294ce19268ed9729fd685d8c09998e0-86-1798162211-1798108211"
     },
     {
       "id": "new-york-knicks-vs-utah-jazz-s2",
@@ -1443,7 +1590,7 @@
       "name": "Brooklyn Nets vs San Antonio Spurs Stream 1",
       "status": "FINISHED",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://sportsbite.org/selfhost/cdn/s-14f83b916575b9ba6604.m3u8?cdn=1"
+      "link": "https://khala.futvivosk.com/global/nba6/index.m3u8?token=1934fc946ec0859cbc31c416c191c466cefcc8f7-bd-1798162210-1798108210"
     },
     {
       "id": "brooklyn-nets-vs-san-antonio-spurs-s2",
@@ -1457,7 +1604,7 @@
       "name": "Boston Celtics vs Portland Trail Blazers Stream 1",
       "status": "FINISHED",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://sportsbite.org/selfhost/cdn/s-856446671acb69242e82.m3u8?cdn=1"
+      "link": "https://playztv.pages.dev/sss/index.m3u8"
     },
     {
       "id": "boston-celtics-vs-portland-trail-blazers-s2",
@@ -1513,7 +1660,7 @@
       "name": "Milwaukee Bucks vs Minnesota Timberwolves Stream 1",
       "status": "FINISHED",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://sportsbite.org/selfhost/cdn/s-7066eec71b7411b93280.m3u8?cdn=1"
+      "link": "https://khala.futvivosk.com/global/nba10/index.m3u8?token=2ce346f411a6e9ef0f46146e2c4ecb0393184612-01-1798162214-1798108214"
     },
     {
       "id": "milwaukee-bucks-vs-minnesota-timberwolves-s2",
@@ -1534,7 +1681,7 @@
       "name": "Memphis Grizzlies vs Toronto Raptors Stream 2",
       "status": "FINISHED",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://sportsbite.org/selfhost/cdn/s-33d28d801ca948126570.m3u8?cdn=1"
+      "link": "https://khala.futvivosk.com/global/nba11/index.m3u8?token=d7ae27aeff1057146c598c9e3443341b716e0daa-45-1798162214-1798108214"
     },
     {
       "id": "memphis-grizzlies-vs-toronto-raptors-s3",
@@ -1555,7 +1702,7 @@
       "name": "New Orleans Pelicans vs Oklahoma City Thunder Stream 1",
       "status": "FINISHED",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://sportsbite.org/selfhost/cdn/s-a816b6a46acc3c18edd3.m3u8?cdn=1"
+      "link": "https://khala.futvivosk.com/global/nba9/index.m3u8?token=e8fdf26895cd550231a0f7eda7ccff92065f417f-c1-1798162213-1798108213"
     },
     {
       "id": "new-orleans-pelicans-vs-oklahoma-city-thunder-s2",
@@ -1569,7 +1716,7 @@
       "name": "Phoenix Suns vs Indiana Pacers Stream 1",
       "status": "FINISHED",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://sportsbite.org/selfhost/cdn/s-20b23cf8a3f83e86e198.m3u8?cdn=1"
+      "link": "https://khala.futvivosk.com/global/nba12/index.m3u8?token=2119005ef64730938f61a87b96d12d61f1841dd3-ef-1798162215-1798108215"
     },
     {
       "id": "phoenix-suns-vs-indiana-pacers-s2",
@@ -1583,7 +1730,7 @@
       "name": "New Mexico Lobos vs Liberty Flames",
       "status": "FINISHED",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://chatgpt.hereisman.net/playlist/63375/load-playlist"
+      "link": "https://playztv.pages.dev/sss/index.m3u8"
     },
     {
       "id": "los-angeles-lakers-vs-denver-nuggets-s1",
@@ -1597,7 +1744,7 @@
       "name": "Los Angeles Lakers vs Denver Nuggets Stream 2",
       "status": "FINISHED",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://sportsbite.org/selfhost/cdn/s-bfc74bd7c95a747930b7.m3u8?cdn=1"
+      "link": "https://khala.futvivosk.com/global/nba13/index.m3u8?token=bd1eca7266698cb3e236530dd6954b8d3cffa543-1d-1798162216-1798108216"
     },
     {
       "id": "los-angeles-lakers-vs-denver-nuggets-s3",
@@ -1646,7 +1793,7 @@
       "name": "Los Angeles Clippers vs Golden State Warriors Stream 3",
       "status": "FINISHED",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "http://193.47.62.55/hls/RRRR.m3u8"
+      "link": "https://khala.futvivosk.com/global/nba15/index.m3u8?token=6b51030a857e6df3ed2de942f8fe88fb4631acbc-41-1798162218-1798108218"
     },
     {
       "id": "los-angeles-clippers-vs-golden-state-warriors-s4",
@@ -1717,6 +1864,97 @@
       "status": "FINISHED",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
       "link": "https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8"
+    },
+    {
+      "id": "al-nasr-dubai-vs-khor-fakkan-s1",
+      "name": "Al-Nasr Dubai vs Khor Fakkan Stream 1",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://live1080.nyxelledgepipeline.com/live/channel21.flv"
+    },
+    {
+      "id": "al-nasr-dubai-vs-khor-fakkan-s2",
+      "name": "Al-Nasr Dubai vs Khor Fakkan Stream 2",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "http://193.47.62.41/hls/YYYYAA.m3u8"
+    },
+    {
+      "id": "g-ztepe-vs-orum-fk-s1",
+      "name": "Göztepe vs Çorum FK Stream 1",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://live1080.nyxelledgepipeline.com/live/channel6.flv"
+    },
+    {
+      "id": "g-ztepe-vs-orum-fk-s2",
+      "name": "Göztepe vs Çorum FK Stream 2",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://live2.vortexstreamnodecdn.com/livecdn/channel-6.flv?auth_key=3000001798115676-0-0-182f3cf7ffa42f7188999a696c972872"
+    },
+    {
+      "id": "g-ztepe-vs-orum-fk-s3",
+      "name": "Göztepe vs Çorum FK Stream 3",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://live2.zktsva.app/live/795819.m3u8"
+    },
+    {
+      "id": "g-ztepe-vs-orum-fk-s4",
+      "name": "Göztepe vs Çorum FK Stream 4",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "http://193.47.62.41/hls/YYYYAAA.m3u8"
+    },
+    {
+      "id": "al-sharjah-vs-al-ain-s1",
+      "name": "Al-Sharjah vs Al-Ain Stream 1",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://live1080.nyxelledgepipeline.com/live/channel13.flv"
+    },
+    {
+      "id": "al-sharjah-vs-al-ain-s2",
+      "name": "Al-Sharjah vs Al-Ain Stream 2",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "http://193.47.62.41/hls/YYYYAA.m3u8"
+    },
+    {
+      "id": "trabzonspor-vs-sebat-spor-kul-b-s1",
+      "name": "Trabzonspor vs Sebat Spor Kulübü Stream 1",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://otte.live.fly.ww.aiv-cdn.net/bom-nitro/live/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd"
+    },
+    {
+      "id": "trabzonspor-vs-sebat-spor-kul-b-s2",
+      "name": "Trabzonspor vs Sebat Spor Kulübü Stream 2",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "http://193.47.62.55/hls/JRRRAAAA.m3u8"
+    },
+    {
+      "id": "be-ikta-jk-vs-eski-ehirspor-s1",
+      "name": "Beşiktaş JK vs Eskişehirspor Stream 1",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://sdn-global-live-streaming-packager-cache.3qsdn.com/77693/77693_264_live.m3u8"
+    },
+    {
+      "id": "be-ikta-jk-vs-eski-ehirspor-s2",
+      "name": "Beşiktaş JK vs Eskişehirspor Stream 2",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://live1080.nyxelledgepipeline.com/live/channel24.flv"
+    },
+    {
+      "id": "be-ikta-jk-vs-eski-ehirspor-s3",
+      "name": "Beşiktaş JK vs Eskişehirspor Stream 3",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "http://193.47.62.41/hls/MMMM.m3u8"
     }
   ]
 }
