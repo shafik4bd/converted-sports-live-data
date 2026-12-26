@@ -1,350 +1,280 @@
 {
-  "lastUpdated": "2026-12-25T23:28:08Z",
-  "totalStreams": 247,
-  "liveCount": 31,
+  "lastUpdated": "2026-12-26T03:21:12Z",
+  "totalStreams": 262,
+  "liveCount": 39,
   "channels": [
-    {
-      "id": "boston-celtics-vs-miami-heat-s1",
-      "name": "Boston Celtics vs Miami Heat Stream 1",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd"
-    },
-    {
-      "id": "boston-celtics-vs-miami-heat-s2",
-      "name": "Boston Celtics vs Miami Heat Stream 2",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd"
-    },
-    {
-      "id": "boston-celtics-vs-miami-heat-s3",
-      "name": "Boston Celtics vs Miami Heat Stream 3",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd"
-    },
-    {
-      "id": "boston-celtics-vs-miami-heat-s4",
-      "name": "Boston Celtics vs Miami Heat Stream 4",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd"
-    },
-    {
-      "id": "boston-celtics-vs-miami-heat-s5",
-      "name": "Boston Celtics vs Miami Heat Stream 5",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd"
-    },
-    {
-      "id": "boston-celtics-vs-miami-heat-s6",
-      "name": "Boston Celtics vs Miami Heat Stream 6",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://digitalstream.nba.com/s/q/iq__3BPTdeyGa8xH81NxN2iZfZjDuGY6/rep/playout/default/hls-clear/playlist.m3u8"
-    },
-    {
-      "id": "boston-celtics-vs-miami-heat-s7",
-      "name": "Boston Celtics vs Miami Heat Stream 7",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://chatgpt.hereisman.net/playlist/63399/load-playlist"
-    },
-    {
-      "id": "boston-celtics-vs-miami-heat-s8",
-      "name": "Boston Celtics vs Miami Heat Stream 8",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://live1080.nyxelledgepipeline.com/live/channel31.flv"
-    },
-    {
-      "id": "boston-celtics-vs-miami-heat-s9",
-      "name": "Boston Celtics vs Miami Heat Stream 9",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "http://193.47.62.55/hls/CCCC.m3u8"
-    },
-    {
-      "id": "denver-broncos-vs-buffalo-bills-s1",
-      "name": "Denver Broncos vs Buffalo Bills Stream 1",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd"
-    },
-    {
-      "id": "denver-broncos-vs-buffalo-bills-s2",
-      "name": "Denver Broncos vs Buffalo Bills Stream 2",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd"
-    },
-    {
-      "id": "denver-broncos-vs-buffalo-bills-s3",
-      "name": "Denver Broncos vs Buffalo Bills Stream 3",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/adfb0913-43b5-4b74-b52b-85b7f139d845/master.m3u8"
-    },
-    {
-      "id": "denver-broncos-vs-buffalo-bills-s4",
-      "name": "Denver Broncos vs Buffalo Bills Stream 4",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://chatgpt.hereisman.net/playlist/63401/load-playlist-multi?&.m3u8"
-    },
-    {
-      "id": "denver-broncos-vs-buffalo-bills-s5",
-      "name": "Denver Broncos vs Buffalo Bills Stream 5",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://chatgpt.hereisman.net/playlist/63402/load-playlist-multi?&.m3u8"
-    },
-    {
-      "id": "denver-broncos-vs-buffalo-bills-s6",
-      "name": "Denver Broncos vs Buffalo Bills Stream 6",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://chatgpt.hereisman.net/playlist/63403/load-playlist-multi?&.m3u8"
-    },
-    {
-      "id": "denver-broncos-vs-buffalo-bills-s7",
-      "name": "Denver Broncos vs Buffalo Bills Stream 7",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://chatgpt.hereisman.net/playlist/63404/load-playlist-multi?&.m3u8"
-    },
-    {
-      "id": "denver-broncos-vs-buffalo-bills-s8",
-      "name": "Denver Broncos vs Buffalo Bills Stream 8",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "http://193.47.62.50/hls/L000.m3u8"
-    },
-    {
-      "id": "los-angeles-lakers-vs-philadelphia-76ers-s1",
-      "name": "Los Angeles Lakers vs Philadelphia 76ers Stream 1",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd"
-    },
-    {
-      "id": "los-angeles-lakers-vs-philadelphia-76ers-s2",
-      "name": "Los Angeles Lakers vs Philadelphia 76ers Stream 2",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd"
-    },
-    {
-      "id": "los-angeles-lakers-vs-philadelphia-76ers-s3",
-      "name": "Los Angeles Lakers vs Philadelphia 76ers Stream 3",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://chatgpt.hereisman.net/playlist/63405/load-playlist-multi?&.m3u8"
-    },
-    {
-      "id": "los-angeles-lakers-vs-philadelphia-76ers-s4",
-      "name": "Los Angeles Lakers vs Philadelphia 76ers Stream 4",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://chatgpt.hereisman.net/playlist/63406/load-playlist-multi?&.m3u8"
-    },
-    {
-      "id": "los-angeles-lakers-vs-philadelphia-76ers-s5",
-      "name": "Los Angeles Lakers vs Philadelphia 76ers Stream 5",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://chatgpt.hereisman.net/playlist/63408/load-playlist-multi?&.m3u8"
-    },
-    {
-      "id": "los-angeles-lakers-vs-philadelphia-76ers-s6",
-      "name": "Los Angeles Lakers vs Philadelphia 76ers Stream 6",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://chatgpt.hereisman.net/playlist/63407/load-playlist-multi?&.m3u8"
-    },
-    {
-      "id": "los-angeles-lakers-vs-philadelphia-76ers-s7",
-      "name": "Los Angeles Lakers vs Philadelphia 76ers Stream 7",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/5bcaad52-3842-444c-bf7c-57694436ed65/master.m3u8"
-    },
-    {
-      "id": "los-angeles-lakers-vs-philadelphia-76ers-s8",
-      "name": "Los Angeles Lakers vs Philadelphia 76ers Stream 8",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "http://193.47.62.55/hls/CCCC.m3u8"
-    },
     {
       "id": "australia-vs-new-zealand-s1",
       "name": "Australia vs New Zealand Stream 1",
       "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd"
+      "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z4p1lrfpcw/out/v1/656b3f4961274ec9b40c16453c256f8c/cenc.mpd"
     },
     {
       "id": "australia-vs-new-zealand-s2",
       "name": "Australia vs New Zealand Stream 2",
       "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd"
+      "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd"
     },
     {
       "id": "australia-vs-new-zealand-s3",
       "name": "Australia vs New Zealand Stream 3",
       "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
+      "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd"
     },
     {
       "id": "australia-vs-new-zealand-s4",
       "name": "Australia vs New Zealand Stream 4",
       "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd"
+      "link": "https://host-64-235-250-99.contentfabric.io/qlibs/ilibBFVVnZD2HsyW1Rmi5atMjddq2NQ/q/hq__YRuqWGD2JLNsyJXB4qFbfNi57AFGAp39ADcjLirwX4hd6mPkbWEo6D7DVHfNvdyL3anVRGRNuXi/rep/playout/default/hls-aes128/playlist.m3u8?authorization=acssjci6Lm16P8uSEuTzRTBgSUekxrsLZXRL3VT7HiW4itjgmaQaxqRrbyJzFzGzyAAKUKBhTJAXuFNQQSicZVyCRAJ3YeRTH7y7g2DVqbZsRDG76G8PTqXKwT5iX9orz5vp1xQynURJaTCyA6wXC4PMQKWmNiKK1ToTzwFuxbPZmoipDraUMwjr78xrLkYt1YBLMMsCiLn37Yjr2eX7or213ppEFCVbzZHWqzfEXWZnj4kWKomut6MgaZTPDy1AMuEvDEBVtzkgGsEqwkfQ2j9Mvg9ZtjSRkSG67kC5ChwKzJYbHshqGbffHsmVkZzpRbBTzjbynCqEeHyBfNW733z7TevGeAKZdpDuPguGkTnqEdvSYxDbKXJrpKfCoknttrPbxC7eqJ1PQyidseZTNdfa6g3S1ABUMeZRvfD6otrR8nhgJquPTkfJk1KeWPuFSL2LKd2CJyZ4aiyyKesL8Wrkvz5yoKZ3RGbsSfEZQY5nBkSgJkpwDErDxV9MA75nTy3NueHSYtgRpjb8v8viyWkq1YgyipDBp3iM3RVw9VTUHTdyBX2R4JbwDRog6ibVskfyCWG8V3fvWrgDm9KC&sid=BC0C454A2E3E"
     },
     {
       "id": "australia-vs-new-zealand-s5",
       "name": "Australia vs New Zealand Stream 5",
       "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://live.msnetworks.net/ten-sports/master.m3u8"
+      "link": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
     },
     {
       "id": "australia-vs-new-zealand-s6",
       "name": "Australia vs New Zealand Stream 6",
       "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd"
+    },
+    {
+      "id": "australia-vs-new-zealand-s7",
+      "name": "Australia vs New Zealand Stream 7",
+      "status": "LIVE",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://live.msnetworks.net/ten-sports/master.m3u8"
+    },
+    {
+      "id": "australia-vs-new-zealand-s8",
+      "name": "Australia vs New Zealand Stream 8",
+      "status": "LIVE",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
       "link": "https://live.msnetworks.net/ptv-sports/master.m3u8"
+    },
+    {
+      "id": "australia-vs-new-zealand-s9",
+      "name": "Australia vs New Zealand Stream 9",
+      "status": "LIVE",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://in-mc-vod.fancode.com/mumbai/4250961_english_hls_97d299f1d062275_2ta-di_h264/index.m3u8"
+    },
+    {
+      "id": "australia-vs-new-zealand-s10",
+      "name": "Australia vs New Zealand Stream 10",
+      "status": "LIVE",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "http://193.47.62.41/hls/FRFRFRa.m3u8"
     },
     {
       "id": "smackdown-vs-smackdown-s1",
       "name": "SmackDown vs SmackDown Stream 1",
-      "status": "UPCOMING",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://hoast-plm.shop/playztv/links.php?id=usahd.mpd"
-    },
-    {
-      "id": "smackdown-vs-smackdown-s2",
-      "name": "SmackDown vs SmackDown Stream 2",
-      "status": "UPCOMING",
+      "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
       "link": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8"
     },
     {
-      "id": "smackdown-vs-smackdown-s3",
-      "name": "SmackDown vs SmackDown Stream 3",
-      "status": "UPCOMING",
+      "id": "smackdown-vs-smackdown-s2",
+      "name": "SmackDown vs SmackDown Stream 2",
+      "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
       "link": "https://jellyfin.fromthyheart.site/dailymotion/live/playlist/1.m3u8"
     },
     {
-      "id": "smackdown-vs-smackdown-s4",
-      "name": "SmackDown vs SmackDown Stream 4",
-      "status": "UPCOMING",
+      "id": "smackdown-vs-smackdown-s3",
+      "name": "SmackDown vs SmackDown Stream 3",
+      "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
       "link": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/5.m3u8"
     },
     {
-      "id": "smackdown-vs-smackdown-s5",
-      "name": "SmackDown vs SmackDown Stream 5",
-      "status": "UPCOMING",
+      "id": "smackdown-vs-smackdown-s4",
+      "name": "SmackDown vs SmackDown Stream 4",
+      "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
       "link": "https://jellyfin.fromthyheart.site/dailymotion/live/playlist/2.m3u8"
     },
     {
-      "id": "smackdown-vs-smackdown-s6",
-      "name": "SmackDown vs SmackDown Stream 6",
-      "status": "UPCOMING",
+      "id": "smackdown-vs-smackdown-s5",
+      "name": "SmackDown vs SmackDown Stream 5",
+      "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
       "link": "https://ubuntu.fromthyheart.site/dailymotion/live/playlist/6.m3u8"
     },
     {
-      "id": "smackdown-vs-smackdown-s7",
-      "name": "SmackDown vs SmackDown Stream 7",
-      "status": "UPCOMING",
+      "id": "smackdown-vs-smackdown-s6",
+      "name": "SmackDown vs SmackDown Stream 6",
+      "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
       "link": "https://jellyfin.fromthyheart.site/dailymotion/live/playlist/3.m3u8"
     },
     {
-      "id": "smackdown-vs-smackdown-s8",
-      "name": "SmackDown vs SmackDown Stream 8",
-      "status": "UPCOMING",
+      "id": "smackdown-vs-smackdown-s7",
+      "name": "SmackDown vs SmackDown Stream 7",
+      "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
       "link": "https://pz.ekkktb.workers.dev/?q=WWE vs wwe"
     },
     {
       "id": "minnesota-timberwolves-vs-oklahoma-city-thunder-s1",
       "name": "Minnesota Timberwolves vs Oklahoma City Thunder Stream 1",
-      "status": "UPCOMING",
+      "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://9.ftlly.com:443/disney5/mono.m3u8?token=1a69556056d5c4148b8a25e5f6773537c7236405-47-1798249510-1798231510"
+      "link": "https://live-en.aisports.cc/moviebox/4766399508068590160_1_5604790670574634240/playlist.m3u8?sign=3a6123ae1d00476540141201cf47ec0e&t=1798249975"
     },
     {
       "id": "minnesota-timberwolves-vs-oklahoma-city-thunder-s2",
       "name": "Minnesota Timberwolves vs Oklahoma City Thunder Stream 2",
-      "status": "UPCOMING",
+      "status": "LIVE",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63413\\/load-playlist"
+    },
+    {
+      "id": "minnesota-timberwolves-vs-oklahoma-city-thunder-s3",
+      "name": "Minnesota Timberwolves vs Oklahoma City Thunder Stream 3",
+      "status": "LIVE",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "http://193.47.62.55/hls/CCCC.m3u8"
+    },
+    {
+      "id": "minnesota-timberwolves-vs-oklahoma-city-thunder-s4",
+      "name": "Minnesota Timberwolves vs Oklahoma City Thunder Stream 4",
+      "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
       "link": "https://live1080.nyxelledgepipeline.com/live/channel29.flv"
     },
     {
       "id": "seattle-seahawks-vs-los-angeles-rams-s1",
       "name": "Seattle Seahawks vs Los Angeles Rams Stream 1",
-      "status": "UPCOMING",
+      "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd"
+      "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/mtjcindelk/out/v1/af4396558d8b4fccb32a14b93fbeb8fa/cenc.mpd"
     },
     {
       "id": "seattle-seahawks-vs-los-angeles-rams-s2",
       "name": "Seattle Seahawks vs Los Angeles Rams Stream 2",
-      "status": "UPCOMING",
+      "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/l7rdyhdyxs/l7rdyhdyxs/cenc.mpd"
+      "link": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/vzpc2chlx9/out/v1/ff38e34f643145fcb53be913097c3c84/cenc.mpd"
     },
     {
       "id": "seattle-seahawks-vs-los-angeles-rams-s3",
       "name": "Seattle Seahawks vs Los Angeles Rams Stream 3",
-      "status": "UPCOMING",
+      "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd"
+      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd"
     },
     {
       "id": "seattle-seahawks-vs-los-angeles-rams-s4",
       "name": "Seattle Seahawks vs Los Angeles Rams Stream 4",
-      "status": "UPCOMING",
+      "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd"
+      "link": "https://otte.cache.aiv-cdn.net/pdx-nitro/playback/m/l7rdyhdyxs/l7rdyhdyxs/cenc.mpd"
     },
     {
       "id": "seattle-seahawks-vs-los-angeles-rams-s5",
       "name": "Seattle Seahawks vs Los Angeles Rams Stream 5",
-      "status": "UPCOMING",
+      "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd"
+      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd"
     },
     {
       "id": "seattle-seahawks-vs-los-angeles-rams-s6",
       "name": "Seattle Seahawks vs Los Angeles Rams Stream 6",
-      "status": "UPCOMING",
+      "status": "LIVE",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd"
+    },
+    {
+      "id": "seattle-seahawks-vs-los-angeles-rams-s7",
+      "name": "Seattle Seahawks vs Los Angeles Rams Stream 7",
+      "status": "LIVE",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd"
+    },
+    {
+      "id": "seattle-seahawks-vs-los-angeles-rams-s8",
+      "name": "Seattle Seahawks vs Los Angeles Rams Stream 8",
+      "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
       "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd"
     },
     {
+      "id": "seattle-seahawks-vs-los-angeles-rams-s9",
+      "name": "Seattle Seahawks vs Los Angeles Rams Stream 9",
+      "status": "LIVE",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63409\\/load-playlist"
+    },
+    {
+      "id": "seattle-seahawks-vs-los-angeles-rams-s10",
+      "name": "Seattle Seahawks vs Los Angeles Rams Stream 10",
+      "status": "LIVE",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/adfb0913-43b5-4b74-b52b-85b7f139d845/master.m3u8"
+    },
+    {
+      "id": "seattle-seahawks-vs-los-angeles-rams-s11",
+      "name": "Seattle Seahawks vs Los Angeles Rams Stream 11",
+      "status": "LIVE",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://chatgpt.hereisman.net/playlist/63411/load-playlist-multi?&.m3u8"
+    },
+    {
+      "id": "seattle-seahawks-vs-los-angeles-rams-s12",
+      "name": "Seattle Seahawks vs Los Angeles Rams Stream 12",
+      "status": "LIVE",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://chatgpt.hereisman.net/playlist/63409/load-playlist-multi?&.m3u8"
+    },
+    {
+      "id": "seattle-seahawks-vs-los-angeles-rams-s13",
+      "name": "Seattle Seahawks vs Los Angeles Rams Stream 13",
+      "status": "LIVE",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://chatgpt.hereisman.net/playlist/63410/load-playlist-multi?&.m3u8"
+    },
+    {
+      "id": "seattle-seahawks-vs-los-angeles-rams-s14",
+      "name": "Seattle Seahawks vs Los Angeles Rams Stream 14",
+      "status": "LIVE",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://chatgpt.hereisman.net/playlist/63412/load-playlist-multi?&.m3u8"
+    },
+    {
+      "id": "seattle-seahawks-vs-los-angeles-rams-s15",
+      "name": "Seattle Seahawks vs Los Angeles Rams Stream 15",
+      "status": "LIVE",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "http://193.47.62.50/hls/L000.m3u8"
+    },
+    {
       "id": "golden-state-warriors-vs-denver-nuggets-s1",
       "name": "Golden State Warriors vs Denver Nuggets Stream 1",
-      "status": "UPCOMING",
+      "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://khala.futvivosk.com/global/nba5/index.m3u8?token=ac1aaca3df16918ce2c46c10e49292a1473c0d97-7b-1798275610-1798221610"
+      "link": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/47e0e314-1345-422d-a5be-5126d103cb48/master.m3u8"
     },
     {
       "id": "golden-state-warriors-vs-denver-nuggets-s2",
       "name": "Golden State Warriors vs Denver Nuggets Stream 2",
-      "status": "UPCOMING",
+      "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
       "link": "https://live1080.nyxelledgepipeline.com/live/channel29.flv"
+    },
+    {
+      "id": "golden-state-warriors-vs-denver-nuggets-s3",
+      "name": "Golden State Warriors vs Denver Nuggets Stream 3",
+      "status": "LIVE",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "http://193.47.62.55/hls/CCCC.m3u8"
     },
     {
       "id": "d3-trophy-t20-vs-d3-trophy-t20-s1",
@@ -1058,7 +988,7 @@
       "name": "WWE RAW vs WWE RAW Stream 4",
       "status": "UPCOMING",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://playztv.pages.dev/sss/index.m3u8"
+      "link": "http://193.47.62.41/hls/FRFRFR.m3u8"
     },
     {
       "id": "wwe-nxt-vs-wwe-nxt-s1",
@@ -1731,6 +1661,181 @@
       "status": "FINISHED",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
       "link": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?"
+    },
+    {
+      "id": "boston-celtics-vs-miami-heat-s1",
+      "name": "Boston Celtics vs Miami Heat Stream 1",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd"
+    },
+    {
+      "id": "boston-celtics-vs-miami-heat-s2",
+      "name": "Boston Celtics vs Miami Heat Stream 2",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd"
+    },
+    {
+      "id": "boston-celtics-vs-miami-heat-s3",
+      "name": "Boston Celtics vs Miami Heat Stream 3",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1/10e708fa029549e8807c7a35f4740adf/cenc.mpd"
+    },
+    {
+      "id": "boston-celtics-vs-miami-heat-s4",
+      "name": "Boston Celtics vs Miami Heat Stream 4",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd"
+    },
+    {
+      "id": "boston-celtics-vs-miami-heat-s5",
+      "name": "Boston Celtics vs Miami Heat Stream 5",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd"
+    },
+    {
+      "id": "boston-celtics-vs-miami-heat-s6",
+      "name": "Boston Celtics vs Miami Heat Stream 6",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://digitalstream.nba.com/s/q/iq__3BPTdeyGa8xH81NxN2iZfZjDuGY6/rep/playout/default/hls-clear/playlist.m3u8"
+    },
+    {
+      "id": "boston-celtics-vs-miami-heat-s7",
+      "name": "Boston Celtics vs Miami Heat Stream 7",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://chatgpt.hereisman.net/playlist/63399/load-playlist"
+    },
+    {
+      "id": "boston-celtics-vs-miami-heat-s8",
+      "name": "Boston Celtics vs Miami Heat Stream 8",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://live1080.nyxelledgepipeline.com/live/channel31.flv"
+    },
+    {
+      "id": "boston-celtics-vs-miami-heat-s9",
+      "name": "Boston Celtics vs Miami Heat Stream 9",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "http://193.47.62.55/hls/CCCC.m3u8"
+    },
+    {
+      "id": "denver-broncos-vs-buffalo-bills-s1",
+      "name": "Denver Broncos vs Buffalo Bills Stream 1",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd"
+    },
+    {
+      "id": "denver-broncos-vs-buffalo-bills-s2",
+      "name": "Denver Broncos vs Buffalo Bills Stream 2",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd"
+    },
+    {
+      "id": "denver-broncos-vs-buffalo-bills-s3",
+      "name": "Denver Broncos vs Buffalo Bills Stream 3",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/adfb0913-43b5-4b74-b52b-85b7f139d845/master.m3u8"
+    },
+    {
+      "id": "denver-broncos-vs-buffalo-bills-s4",
+      "name": "Denver Broncos vs Buffalo Bills Stream 4",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://chatgpt.hereisman.net/playlist/63401/load-playlist-multi?&.m3u8"
+    },
+    {
+      "id": "denver-broncos-vs-buffalo-bills-s5",
+      "name": "Denver Broncos vs Buffalo Bills Stream 5",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://chatgpt.hereisman.net/playlist/63402/load-playlist-multi?&.m3u8"
+    },
+    {
+      "id": "denver-broncos-vs-buffalo-bills-s6",
+      "name": "Denver Broncos vs Buffalo Bills Stream 6",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://chatgpt.hereisman.net/playlist/63403/load-playlist-multi?&.m3u8"
+    },
+    {
+      "id": "denver-broncos-vs-buffalo-bills-s7",
+      "name": "Denver Broncos vs Buffalo Bills Stream 7",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://chatgpt.hereisman.net/playlist/63404/load-playlist-multi?&.m3u8"
+    },
+    {
+      "id": "denver-broncos-vs-buffalo-bills-s8",
+      "name": "Denver Broncos vs Buffalo Bills Stream 8",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "http://193.47.62.50/hls/L000.m3u8"
+    },
+    {
+      "id": "los-angeles-lakers-vs-philadelphia-76ers-s1",
+      "name": "Los Angeles Lakers vs Philadelphia 76ers Stream 1",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd"
+    },
+    {
+      "id": "los-angeles-lakers-vs-philadelphia-76ers-s2",
+      "name": "Los Angeles Lakers vs Philadelphia 76ers Stream 2",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd"
+    },
+    {
+      "id": "los-angeles-lakers-vs-philadelphia-76ers-s3",
+      "name": "Los Angeles Lakers vs Philadelphia 76ers Stream 3",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://chatgpt.hereisman.net/playlist/63405/load-playlist-multi?&.m3u8"
+    },
+    {
+      "id": "los-angeles-lakers-vs-philadelphia-76ers-s4",
+      "name": "Los Angeles Lakers vs Philadelphia 76ers Stream 4",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://chatgpt.hereisman.net/playlist/63406/load-playlist-multi?&.m3u8"
+    },
+    {
+      "id": "los-angeles-lakers-vs-philadelphia-76ers-s5",
+      "name": "Los Angeles Lakers vs Philadelphia 76ers Stream 5",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://chatgpt.hereisman.net/playlist/63408/load-playlist-multi?&.m3u8"
+    },
+    {
+      "id": "los-angeles-lakers-vs-philadelphia-76ers-s6",
+      "name": "Los Angeles Lakers vs Philadelphia 76ers Stream 6",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://chatgpt.hereisman.net/playlist/63407/load-playlist-multi?&.m3u8"
+    },
+    {
+      "id": "los-angeles-lakers-vs-philadelphia-76ers-s7",
+      "name": "Los Angeles Lakers vs Philadelphia 76ers Stream 7",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/5bcaad52-3842-444c-bf7c-57694436ed65/master.m3u8"
+    },
+    {
+      "id": "los-angeles-lakers-vs-philadelphia-76ers-s8",
+      "name": "Los Angeles Lakers vs Philadelphia 76ers Stream 8",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "http://193.47.62.55/hls/CCCC.m3u8"
     }
   ]
 }
