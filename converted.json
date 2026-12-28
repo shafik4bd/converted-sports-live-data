@@ -1,217 +1,14 @@
 {
-  "lastUpdated": "2026-12-27T22:39:09Z",
+  "lastUpdated": "2026-12-28T02:24:05Z",
   "totalStreams": 203,
-  "liveCount": 42,
+  "liveCount": 44,
   "channels": [
-    {
-      "id": "darts-vs-darts-s1",
-      "name": "Darts vs Darts Stream 1",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ooxlwvhcpk/out/v1/0d8409dd79da4982bd705a88df6eb37f/cenc.mpd"
-    },
-    {
-      "id": "darts-vs-darts-s2",
-      "name": "Darts vs Darts Stream 2",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/uwigo9gxi4/out/v1/7d97524cc6cb4a4b929bbab610c50bf8/cenc.mpd"
-    },
-    {
-      "id": "darts-vs-darts-s3",
-      "name": "Darts vs Darts Stream 3",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd"
-    },
-    {
-      "id": "darts-vs-darts-s4",
-      "name": "Darts vs Darts Stream 4",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd"
-    },
-    {
-      "id": "darts-vs-darts-s5",
-      "name": "Darts vs Darts Stream 5",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "http://193.47.62.41/hls/EEEEAAAAAA.m3u8"
-    },
-    {
-      "id": "munster-vs-leinster-rugby",
-      "name": "Munster vs Leinster Rugby",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd"
-    },
-    {
-      "id": "chicago-blackhawks-vs-philadelphia-flyers-s1",
-      "name": "Chicago Blackhawks vs Philadelphia Flyers Stream 1",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8amj32mu6f/out/v1/87192d687a094a6eb5e826b3173a7e7d/cenc.mpd"
-    },
-    {
-      "id": "chicago-blackhawks-vs-philadelphia-flyers-s2",
-      "name": "Chicago Blackhawks vs Philadelphia Flyers Stream 2",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lzphg2q9lg/out/v1/0d504a784fd9420b9d78329e1237240e/cenc.mpd"
-    },
-    {
-      "id": "chicago-blackhawks-vs-philadelphia-flyers-s3",
-      "name": "Chicago Blackhawks vs Philadelphia Flyers Stream 3",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63495\\/load-playlist"
-    },
-    {
-      "id": "chicago-blackhawks-vs-philadelphia-flyers-s4",
-      "name": "Chicago Blackhawks vs Philadelphia Flyers Stream 4",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3be918b5-aee9-4975-85e0-43155c4f828f/master.m3u8"
-    },
-    {
-      "id": "chicago-blackhawks-vs-philadelphia-flyers-s5",
-      "name": "Chicago Blackhawks vs Philadelphia Flyers Stream 5",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://chatgpt.hereisman.net/playlist/63495/load-playlist"
-    },
-    {
-      "id": "chicago-blackhawks-vs-philadelphia-flyers-s6",
-      "name": "Chicago Blackhawks vs Philadelphia Flyers Stream 6",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://chatgpt.hereisman.net/playlist/63496/load-playlist-multi?&.m3u8"
-    },
-    {
-      "id": "chicago-blackhawks-vs-philadelphia-flyers-s7",
-      "name": "Chicago Blackhawks vs Philadelphia Flyers Stream 7",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://chatgpt.hereisman.net/playlist/63495/load-playlist-multi?&.m3u8"
-    },
-    {
-      "id": "houston-rockets-vs-oklahoma-city-thunder-s1",
-      "name": "Houston Rockets vs Oklahoma City Thunder Stream 1",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63502\\/load-playlist"
-    },
-    {
-      "id": "houston-rockets-vs-oklahoma-city-thunder-s2",
-      "name": "Houston Rockets vs Oklahoma City Thunder Stream 2",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/cbcd6425-1277-432e-946f-9e802dc4150b/master.m3u8"
-    },
-    {
-      "id": "houston-rockets-vs-oklahoma-city-thunder-s3",
-      "name": "Houston Rockets vs Oklahoma City Thunder Stream 3",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://live1.zelvarmediatransit.com/live/channel49.flv?wsSecret=5966123b13ac788d3bf3c90e2edf3c7a&wsABSTime=1798439687"
-    },
-    {
-      "id": "houston-rockets-vs-oklahoma-city-thunder-s4",
-      "name": "Houston Rockets vs Oklahoma City Thunder Stream 4",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "http://193.47.62.44/hls/LZZZ.m3u8"
-    },
-    {
-      "id": "slovakia-u20-vs-sweden-u20-s1",
-      "name": "Slovakia U20 vs Sweden U20 Stream 1",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd"
-    },
-    {
-      "id": "slovakia-u20-vs-sweden-u20-s2",
-      "name": "Slovakia U20 vs Sweden U20 Stream 2",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd"
-    },
-    {
-      "id": "las-vegas-raiders-vs-tennessee-titans-s1",
-      "name": "Las Vegas Raiders vs Tennessee Titans Stream 1",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd"
-    },
-    {
-      "id": "las-vegas-raiders-vs-tennessee-titans-s2",
-      "name": "Las Vegas Raiders vs Tennessee Titans Stream 2",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://chatgpt.hereisman.net/playlist/63501/load-playlist?"
-    },
-    {
-      "id": "las-vegas-raiders-vs-tennessee-titans-s3",
-      "name": "Las Vegas Raiders vs Tennessee Titans Stream 3",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://chatgpt.hereisman.net/playlist/63501/load-playlist"
-    },
-    {
-      "id": "las-vegas-raiders-vs-tennessee-titans-s4",
-      "name": "Las Vegas Raiders vs Tennessee Titans Stream 4",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://pl.playlist6.space/playlist/63501/simplefuturetower92/caxi"
-    },
-    {
-      "id": "kansas-city-chiefs-vs-san-francisco-49ers-s1",
-      "name": "Kansas City Chiefs vs San Francisco 49ers Stream 1",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/t5cdscxxqm/out/v1/ce1f4f7e64bf457da18e7fcb838fe344/cenc.mpd"
-    },
-    {
-      "id": "kansas-city-chiefs-vs-san-francisco-49ers-s2",
-      "name": "Kansas City Chiefs vs San Francisco 49ers Stream 2",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://chatgpt.hereisman.net/playlist/63504/load-playlist-multi?&.m3u8"
-    },
-    {
-      "id": "kansas-city-chiefs-vs-san-francisco-49ers-s3",
-      "name": "Kansas City Chiefs vs San Francisco 49ers Stream 3",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://chatgpt.hereisman.net/playlist/63499/load-playlist-multi?&.m3u8"
-    },
-    {
-      "id": "kansas-city-chiefs-vs-san-francisco-49ers-s4",
-      "name": "Kansas City Chiefs vs San Francisco 49ers Stream 4",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "http://193.47.62.55/hls/KIKIKIAAA.m3u8"
-    },
-    {
-      "id": "st-louis-blues-vs-new-york-rangers-s1",
-      "name": "St. Louis Blues vs New York Rangers Stream 1",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/05a5a492-7458-4574-9e72-34bd05ddbdf8/master.m3u8"
-    },
-    {
-      "id": "st-louis-blues-vs-new-york-rangers-s2",
-      "name": "St. Louis Blues vs New York Rangers Stream 2",
-      "status": "LIVE",
-      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://chatgpt.hereisman.net/playlist/63505/load-playlist"
-    },
     {
       "id": "orlando-magic-vs-milwaukee-bucks-s1",
       "name": "Orlando Magic vs Milwaukee Bucks Stream 1",
       "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://khala.futvivosk.com/global/nba4/index.m3u8?token=830d995e838f7400fbe38346e41454d70c7a2b9e-ed-1798444809-1798390809"
+      "link": "http://193.47.62.41/hls/ZZZZA.m3u8"
     },
     {
       "id": "orlando-magic-vs-milwaukee-bucks-s2",
@@ -232,7 +29,7 @@
       "name": "Sacramento Kings vs Utah Jazz Stream 1",
       "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://khala.futvivosk.com/global/nba6/index.m3u8?token=85b09846d1a8a63390d54a60a4644f997e76ed28-90-1798444810-1798390810"
+      "link": "http://193.47.62.44/hls/IIIIA.m3u8"
     },
     {
       "id": "sacramento-kings-vs-utah-jazz-s2",
@@ -246,14 +43,14 @@
       "name": "Cleveland Cavaliers vs Washington Wizards",
       "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://mycelgrid.s3.eu-north-1.amazonaws.com/cavaliers.m3u8"
+      "link": "http://193.47.62.41/hls/ZZZZ.m3u8"
     },
     {
       "id": "new-york-knicks-vs-brooklyn-nets-s1",
       "name": "New York Knicks vs Brooklyn Nets Stream 1",
       "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://khala.futvivosk.com/global/nba3/index.m3u8?token=3a5d8f282daf8c2b10b88ee323dd9703ba94464d-46-1798444808-1798390808"
+      "link": "http://193.47.62.59/hls/SSSS.m3u8"
     },
     {
       "id": "new-york-knicks-vs-brooklyn-nets-s2",
@@ -267,7 +64,7 @@
       "name": "Miami Heat vs Charlotte Hornets Stream 1",
       "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://khala.futvivosk.com/global/nba2/index.m3u8?token=b4b716ccf846e686c49512df9edbc0f7c389d208-fa-1798444807-1798390807"
+      "link": "http://193.47.62.44/hls/IIII.m3u8"
     },
     {
       "id": "miami-heat-vs-charlotte-hornets-s2",
@@ -288,7 +85,7 @@
       "name": "Columbus Blue Jackets vs Edmonton Oilers Stream 2",
       "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://ym9yzq.fubo18.com/disney13/mono.m3u8?token=4d4ab4c390b2c320d818ae45622febfd7862173a-3a-1798427713-1798409713"
+      "link": "https://chatgpt.hereisman.net/playlist/63511/load-playlist"
     },
     {
       "id": "switzerland-u20-vs-norway-u20",
@@ -300,217 +97,217 @@
     {
       "id": "san-antonio-spurs-vs-atlanta-hawks-s1",
       "name": "San Antonio Spurs vs Atlanta Hawks Stream 1",
-      "status": "UPCOMING",
+      "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://khala.futvivosk.com/global/nba8/index.m3u8?token=8bb6556f3c645d6afd8108f87f58ab3e123289ef-b9-1798444812-1798390812"
+      "link": "http://193.47.62.41/hls/ZZZZAA.m3u8"
     },
     {
       "id": "san-antonio-spurs-vs-atlanta-hawks-s2",
       "name": "San Antonio Spurs vs Atlanta Hawks Stream 2",
-      "status": "UPCOMING",
+      "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
       "link": "https://live1.zelvarmediatransit.com/live/channel48.flv?wsSecret=8554eb1e2a5faef9a71025e87ee6fc72&wsABSTime=1798439823"
     },
     {
       "id": "detroit-pistons-vs-portland-trail-blazers-s1",
       "name": "Detroit Pistons vs Portland Trail Blazers Stream 1",
-      "status": "UPCOMING",
+      "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://khala.futvivosk.com/global/nba7/index.m3u8?token=2ffbbc5bdf140067f0a6872a33157de83f2993aa-c4-1798444811-1798390811"
+      "link": "http://193.47.62.59/hls/SSSSA.m3u8"
     },
     {
       "id": "detroit-pistons-vs-portland-trail-blazers-s2",
       "name": "Detroit Pistons vs Portland Trail Blazers Stream 2",
-      "status": "UPCOMING",
+      "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
       "link": "https://live1.zelvarmediatransit.com/live/channel47.flv?wsSecret=381499260687b470af39a274bb1f9aa2&wsABSTime=1798439641"
     },
     {
       "id": "montr-al-canadiens-vs-dallas-stars",
       "name": "Montréal Canadiens vs Dallas Stars",
-      "status": "UPCOMING",
+      "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://playztv.pages.dev/sss/index.m3u8"
+      "link": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/6477d0e8-cafb-44e6-abda-26ac3ce9160c/master.m3u8"
     },
     {
       "id": "new-york-islanders-vs-ottawa-senators",
       "name": "New York Islanders vs Ottawa Senators",
-      "status": "UPCOMING",
+      "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://playztv.pages.dev/sss/index.m3u8"
+      "link": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/90261c3f-1f40-4d66-8980-75a167525b63/master.m3u8"
     },
     {
       "id": "new-jersey-devils-vs-boston-bruins-s1",
       "name": "New Jersey Devils vs Boston Bruins Stream 1",
-      "status": "UPCOMING",
+      "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
       "link": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd"
     },
     {
       "id": "new-jersey-devils-vs-boston-bruins-s2",
       "name": "New Jersey Devils vs Boston Bruins Stream 2",
-      "status": "UPCOMING",
+      "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://playztv.pages.dev/sss/index.m3u8"
+      "link": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/e96c7ea1-1b25-4f9f-92b8-6b36187a356f/master.m3u8"
     },
     {
       "id": "australia-vs-new-zealand-s1",
       "name": "Australia vs New Zealand Stream 1",
-      "status": "UPCOMING",
+      "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
       "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd"
     },
     {
       "id": "australia-vs-new-zealand-s2",
       "name": "Australia vs New Zealand Stream 2",
-      "status": "UPCOMING",
+      "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
       "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd"
     },
     {
       "id": "australia-vs-new-zealand-s3",
       "name": "Australia vs New Zealand Stream 3",
-      "status": "UPCOMING",
+      "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
       "link": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
     },
     {
       "id": "australia-vs-new-zealand-s4",
       "name": "Australia vs New Zealand Stream 4",
-      "status": "UPCOMING",
+      "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
       "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd"
     },
     {
       "id": "australia-vs-new-zealand-s5",
       "name": "Australia vs New Zealand Stream 5",
-      "status": "UPCOMING",
+      "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
       "link": "https://gere5tgtrhhrtygtdf.pages.dev/main/secure/6ffc61f93295b52b3ff43b9dd9d10a246dd4d0f291ce61680956029c3380a3d1/1798354585/fox-sports-501.m3u8"
     },
     {
       "id": "australia-vs-new-zealand-s6",
       "name": "Australia vs New Zealand Stream 6",
-      "status": "UPCOMING",
+      "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
       "link": "https://live.msnetworks.net/ten-sports/master.m3u8"
     },
     {
       "id": "australia-vs-new-zealand-s7",
       "name": "Australia vs New Zealand Stream 7",
-      "status": "UPCOMING",
+      "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
       "link": "https://live.msnetworks.net/ptv-sports/master.m3u8"
     },
     {
       "id": "denver-nuggets-vs-indiana-pacers-s1",
       "name": "Denver Nuggets vs Indiana Pacers Stream 1",
-      "status": "UPCOMING",
+      "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://khala.futvivosk.com/global/nba9/index.m3u8?token=ac400214a45fce5146ef6742d2249caefd41160c-d9-1798444813-1798390813"
+      "link": "http://193.47.62.44/hls/IIIIAA.m3u8"
     },
     {
       "id": "denver-nuggets-vs-indiana-pacers-s2",
       "name": "Denver Nuggets vs Indiana Pacers Stream 2",
-      "status": "UPCOMING",
+      "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
       "link": "https://live1080.nyxelledgepipeline.com/live/channel31.flv"
     },
     {
       "id": "anaheim-ducks-vs-colorado-avalanche",
       "name": "Anaheim Ducks vs Colorado Avalanche",
-      "status": "UPCOMING",
+      "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://playztv.pages.dev/sss/index.m3u8"
+      "link": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/45a1ab26-ded6-4ce6-9685-0b409eb676fb/master.m3u8"
     },
     {
       "id": "dallas-cowboys-vs-jacksonville-jaguars-s1",
       "name": "Dallas Cowboys vs Jacksonville Jaguars Stream 1",
-      "status": "UPCOMING",
+      "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
       "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1/c14185a397544650b9761d43ad2e8e91/cenc.mpd"
     },
     {
       "id": "dallas-cowboys-vs-jacksonville-jaguars-s2",
       "name": "Dallas Cowboys vs Jacksonville Jaguars Stream 2",
-      "status": "UPCOMING",
+      "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
       "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd"
     },
     {
       "id": "dallas-cowboys-vs-jacksonville-jaguars-s3",
       "name": "Dallas Cowboys vs Jacksonville Jaguars Stream 3",
-      "status": "UPCOMING",
+      "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
       "link": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd"
     },
     {
       "id": "dallas-cowboys-vs-jacksonville-jaguars-s4",
       "name": "Dallas Cowboys vs Jacksonville Jaguars Stream 4",
-      "status": "UPCOMING",
+      "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
       "link": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd"
     },
     {
       "id": "dallas-cowboys-vs-jacksonville-jaguars-s5",
       "name": "Dallas Cowboys vs Jacksonville Jaguars Stream 5",
-      "status": "UPCOMING",
+      "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://khala.futvivosk.com/global/espn2/index.m3u8?token=c7487ea0f5a92fb17482b419148f6bfa0f1c6895-2b-1798444826-1798390826"
+      "link": "https://sportsbite.org/selfhost/cdn/s-d7c7b02ae08ae2548936.m3u8?cdn=1"
     },
     {
       "id": "golden-state-warriors-vs-minnesota-timberwolves-s1",
       "name": "Golden State Warriors vs Minnesota Timberwolves Stream 1",
-      "status": "UPCOMING",
+      "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://khala.futvivosk.com/global/nba10/index.m3u8?token=434ea6096e30a7affbdf34ff4e05fd5ad299d9d9-3a-1798444814-1798390814"
+      "link": "http://193.47.62.59/hls/SSSSAA.m3u8"
     },
     {
       "id": "golden-state-warriors-vs-minnesota-timberwolves-s2",
       "name": "Golden State Warriors vs Minnesota Timberwolves Stream 2",
-      "status": "UPCOMING",
+      "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
       "link": "https://live1080.nyxelledgepipeline.com/live/channel29.flv"
     },
     {
       "id": "germany-u20-vs-finland-u20-s1",
       "name": "Germany U20 vs Finland U20 Stream 1",
-      "status": "UPCOMING",
+      "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
       "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd"
     },
     {
       "id": "germany-u20-vs-finland-u20-s2",
       "name": "Germany U20 vs Finland U20 Stream 2",
-      "status": "UPCOMING",
+      "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
       "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd"
     },
     {
       "id": "los-angeles-lakers-vs-memphis-grizzlies-s1",
       "name": "Los Angeles Lakers vs Memphis Grizzlies Stream 1",
-      "status": "UPCOMING",
+      "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://khala.futvivosk.com/global/nba12/index.m3u8?token=a5a710aeb77fb24bd0f4813d9ad6466bfd38edb7-79-1798444815-1798390815"
+      "link": "http://193.47.62.44/hls/IIIIAAA.m3u8"
     },
     {
       "id": "los-angeles-lakers-vs-memphis-grizzlies-s2",
       "name": "Los Angeles Lakers vs Memphis Grizzlies Stream 2",
-      "status": "UPCOMING",
+      "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
       "link": "https://live1080.nyxelledgepipeline.com/live/channel27.flv"
     },
     {
       "id": "los-angeles-clippers-vs-philadelphia-76ers-s1",
       "name": "Los Angeles Clippers vs Philadelphia 76ers Stream 1",
-      "status": "UPCOMING",
+      "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
-      "link": "https://khala.futvivosk.com/global/nba11/index.m3u8?token=61740aa741d3562f887ec5ed50e9f60e4fd6f4b7-5f-1798444814-1798390814"
+      "link": "http://193.47.62.41/hls/ZZZZAAA.m3u8"
     },
     {
       "id": "los-angeles-clippers-vs-philadelphia-76ers-s2",
       "name": "Los Angeles Clippers vs Philadelphia 76ers Stream 2",
-      "status": "UPCOMING",
+      "status": "LIVE",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
       "link": "https://live1080.nyxelledgepipeline.com/live/channel25.flv"
     },
@@ -1423,6 +1220,209 @@
       "status": "FINISHED",
       "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
       "link": "http://193.47.62.55/hls/KIKIKIAA.m3u8"
+    },
+    {
+      "id": "darts-vs-darts-s1",
+      "name": "Darts vs Darts Stream 1",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/ooxlwvhcpk/out/v1/0d8409dd79da4982bd705a88df6eb37f/cenc.mpd"
+    },
+    {
+      "id": "darts-vs-darts-s2",
+      "name": "Darts vs Darts Stream 2",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/uwigo9gxi4/out/v1/7d97524cc6cb4a4b929bbab610c50bf8/cenc.mpd"
+    },
+    {
+      "id": "darts-vs-darts-s3",
+      "name": "Darts vs Darts Stream 3",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd"
+    },
+    {
+      "id": "darts-vs-darts-s4",
+      "name": "Darts vs Darts Stream 4",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd"
+    },
+    {
+      "id": "darts-vs-darts-s5",
+      "name": "Darts vs Darts Stream 5",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "http://193.47.62.41/hls/EEEEAAAAAA.m3u8"
+    },
+    {
+      "id": "munster-vs-leinster-rugby",
+      "name": "Munster vs Leinster Rugby",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd"
+    },
+    {
+      "id": "chicago-blackhawks-vs-philadelphia-flyers-s1",
+      "name": "Chicago Blackhawks vs Philadelphia Flyers Stream 1",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://otte.cache.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/8amj32mu6f/out/v1/87192d687a094a6eb5e826b3173a7e7d/cenc.mpd"
+    },
+    {
+      "id": "chicago-blackhawks-vs-philadelphia-flyers-s2",
+      "name": "Chicago Blackhawks vs Philadelphia Flyers Stream 2",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lzphg2q9lg/out/v1/0d504a784fd9420b9d78329e1237240e/cenc.mpd"
+    },
+    {
+      "id": "chicago-blackhawks-vs-philadelphia-flyers-s3",
+      "name": "Chicago Blackhawks vs Philadelphia Flyers Stream 3",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63495\\/load-playlist"
+    },
+    {
+      "id": "chicago-blackhawks-vs-philadelphia-flyers-s4",
+      "name": "Chicago Blackhawks vs Philadelphia Flyers Stream 4",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/3be918b5-aee9-4975-85e0-43155c4f828f/master.m3u8"
+    },
+    {
+      "id": "chicago-blackhawks-vs-philadelphia-flyers-s5",
+      "name": "Chicago Blackhawks vs Philadelphia Flyers Stream 5",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://chatgpt.hereisman.net/playlist/63495/load-playlist"
+    },
+    {
+      "id": "chicago-blackhawks-vs-philadelphia-flyers-s6",
+      "name": "Chicago Blackhawks vs Philadelphia Flyers Stream 6",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://chatgpt.hereisman.net/playlist/63496/load-playlist-multi?&.m3u8"
+    },
+    {
+      "id": "chicago-blackhawks-vs-philadelphia-flyers-s7",
+      "name": "Chicago Blackhawks vs Philadelphia Flyers Stream 7",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://chatgpt.hereisman.net/playlist/63495/load-playlist-multi?&.m3u8"
+    },
+    {
+      "id": "houston-rockets-vs-oklahoma-city-thunder-s1",
+      "name": "Houston Rockets vs Oklahoma City Thunder Stream 1",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https:\\/\\/chatgpt.hereisman.net\\/playlist\\/63502\\/load-playlist"
+    },
+    {
+      "id": "houston-rockets-vs-oklahoma-city-thunder-s2",
+      "name": "Houston Rockets vs Oklahoma City Thunder Stream 2",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/cbcd6425-1277-432e-946f-9e802dc4150b/master.m3u8"
+    },
+    {
+      "id": "houston-rockets-vs-oklahoma-city-thunder-s3",
+      "name": "Houston Rockets vs Oklahoma City Thunder Stream 3",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://live1.zelvarmediatransit.com/live/channel49.flv?wsSecret=5966123b13ac788d3bf3c90e2edf3c7a&wsABSTime=1798439687"
+    },
+    {
+      "id": "houston-rockets-vs-oklahoma-city-thunder-s4",
+      "name": "Houston Rockets vs Oklahoma City Thunder Stream 4",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "http://193.47.62.44/hls/LZZZ.m3u8"
+    },
+    {
+      "id": "slovakia-u20-vs-sweden-u20-s1",
+      "name": "Slovakia U20 vs Sweden U20 Stream 1",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd"
+    },
+    {
+      "id": "slovakia-u20-vs-sweden-u20-s2",
+      "name": "Slovakia U20 vs Sweden U20 Stream 2",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd"
+    },
+    {
+      "id": "las-vegas-raiders-vs-tennessee-titans-s1",
+      "name": "Las Vegas Raiders vs Tennessee Titans Stream 1",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd"
+    },
+    {
+      "id": "las-vegas-raiders-vs-tennessee-titans-s2",
+      "name": "Las Vegas Raiders vs Tennessee Titans Stream 2",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://chatgpt.hereisman.net/playlist/63501/load-playlist?"
+    },
+    {
+      "id": "las-vegas-raiders-vs-tennessee-titans-s3",
+      "name": "Las Vegas Raiders vs Tennessee Titans Stream 3",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://chatgpt.hereisman.net/playlist/63501/load-playlist"
+    },
+    {
+      "id": "las-vegas-raiders-vs-tennessee-titans-s4",
+      "name": "Las Vegas Raiders vs Tennessee Titans Stream 4",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://pl.playlist6.space/playlist/63501/simplefuturetower92/caxi"
+    },
+    {
+      "id": "kansas-city-chiefs-vs-san-francisco-49ers-s1",
+      "name": "Kansas City Chiefs vs San Francisco 49ers Stream 1",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/t5cdscxxqm/out/v1/ce1f4f7e64bf457da18e7fcb838fe344/cenc.mpd"
+    },
+    {
+      "id": "kansas-city-chiefs-vs-san-francisco-49ers-s2",
+      "name": "Kansas City Chiefs vs San Francisco 49ers Stream 2",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://chatgpt.hereisman.net/playlist/63504/load-playlist-multi?&.m3u8"
+    },
+    {
+      "id": "kansas-city-chiefs-vs-san-francisco-49ers-s3",
+      "name": "Kansas City Chiefs vs San Francisco 49ers Stream 3",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://chatgpt.hereisman.net/playlist/63499/load-playlist-multi?&.m3u8"
+    },
+    {
+      "id": "kansas-city-chiefs-vs-san-francisco-49ers-s4",
+      "name": "Kansas City Chiefs vs San Francisco 49ers Stream 4",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "http://193.47.62.55/hls/KIKIKIAAA.m3u8"
+    },
+    {
+      "id": "st-louis-blues-vs-new-york-rangers-s1",
+      "name": "St. Louis Blues vs New York Rangers Stream 1",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/05a5a492-7458-4574-9e72-34bd05ddbdf8/master.m3u8"
+    },
+    {
+      "id": "st-louis-blues-vs-new-york-rangers-s2",
+      "name": "St. Louis Blues vs New York Rangers Stream 2",
+      "status": "FINISHED",
+      "logo": "https://raw.githubusercontent.com/shafik4bd/converted-sports-live-data/refs/heads/main/live.avif",
+      "link": "https://chatgpt.hereisman.net/playlist/63505/load-playlist"
     }
   ]
 }
